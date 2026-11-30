@@ -262,14 +262,22 @@ code { color: #0A3069; }
   text-align: left; padding: 12px 16px;
   border-bottom: 1px solid var(--line); vertical-align: middle;
 }
-.lb th {
+.lb thead th {
   font-family: var(--f-mono); font-size: .66rem; font-weight: 500;
   text-transform: uppercase; letter-spacing: .07em;
   color: var(--ink-faint); background: var(--canvas-sub);
   border-bottom: 1px solid var(--line-strong);
 }
-.lb tbody tr:last-child td { border-bottom: 0; }
-.lb tbody tr:hover td { background: var(--canvas-sub); }
+.lb tbody th { font-weight: 600; }
+.lb tbody tr:last-child > * { border-bottom: 0; }
+.lb tbody tr:hover > * { background: var(--canvas-sub); }
+.lb .lb__num { text-align: right; font-variant-numeric: tabular-nums; }
+.lb__heading {
+  display: inline-flex; align-items: center; gap: .375rem;
+  white-space: nowrap; vertical-align: middle;
+}
+.lb-scroll { overflow-x: auto; }
+.lb-note { margin-top: 12px; color: var(--ink-soft); font-size: .9rem; }
 .lb__rank {
   font-family: var(--f-mono); font-weight: 700; color: var(--ink);
   border-right: 1px solid var(--line);
@@ -278,11 +286,6 @@ code { color: #0A3069; }
 .lb tbody tr:nth-child(1) .lb__rank { box-shadow: inset 3px 0 0 var(--syn-key); }
 .lb tbody tr:nth-child(2) .lb__rank { box-shadow: inset 3px 0 0 var(--line-strong); }
 .lb tbody tr:nth-child(3) .lb__rank { box-shadow: inset 3px 0 0 var(--syn-var); }
-/* placeholder rows, until results are posted */
-.lb__empty {
-  color: var(--ink-faint); font-family: var(--f-mono); font-size: .78rem;
-  font-style: normal;
-}
 
 /* ===================================================== ACKNOWLEDGEMENT = */
 /* Course supporter credit: compact enough to stay secondary to the page

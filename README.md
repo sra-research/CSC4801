@@ -8,7 +8,7 @@ site built for GitHub Pages, with no build step and no dependencies.
 | File | Purpose |
 | --- | --- |
 | `index.html` | Course introduction: title and logistics, teaching staff (`#staff`), and the full Tue/Thu schedule (`#schedule`) |
-| `project.html` | Team project — an empty leaderboard template for posting competition standings |
+| `project.html` | Team project — daily audit standings |
 
 ## Structure
 
@@ -47,9 +47,11 @@ which draws a red left edge.
 
 ## Updating the leaderboard
 
-`project.html` holds eight placeholder rows. Replace each `lb__empty` cell with
-real cells for team, score, and notes; add or delete rows freely. The
-top three ranks automatically take a coloured left edge.
+Use the 20:00 Beijing time cutoff for each daily snapshot. Update the visible
+date and the `datetime` value in `project.html` together. Record each team's
+total audit points, distinct confirmed findings, and credited repairs. Sort by
+points descending, give tied teams the same rank, and skip the ranks occupied
+by the other tied teams.
 
 ## Design
 
