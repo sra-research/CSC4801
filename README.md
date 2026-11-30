@@ -48,10 +48,17 @@ which draws a red left edge.
 ## Updating the leaderboard
 
 Use the 20:00 Beijing time cutoff for each daily snapshot. Update the visible
-date and the `datetime` value in `project.html` together. Record each team's
-total audit points, distinct confirmed findings, and credited repairs. Sort by
-points descending, give tied teams the same rank, and skip the ranks occupied
-by the other tied teams.
+date and the `datetime` value in `project.html` together.
+
+Count finding and repair credit only after a student @mentions course staff on
+the GitHub issue and explicitly requests that credit. Track finding and repair
+requests separately, even when they are on the same issue. Apply the course
+rubric to each request and reply on the tagged issue with the decision or the
+reason it is pending.
+
+Record each team's total audit points, credited distinct findings, and credited
+repairs. Sort by points descending, give tied teams the same rank, and skip
+the ranks occupied by the other tied teams.
 
 ## Design
 
