@@ -48,10 +48,24 @@ which draws a red left edge.
 ## Updating the leaderboard
 
 Use the 20:00 Beijing time cutoff for each daily snapshot. Update the visible
-date and the `datetime` value in `project.html` together. Record each team's
-total audit points, distinct confirmed findings, and credited repairs. Sort by
-points descending, give tied teams the same rank, and skip the ranks occupied
-by the other tied teams.
+date and the `datetime` value in `project.html` together.
+
+Review all audit issues. Count a finding for the reporting team when the target
+team confirms it, or when the report has been open for more than 25 hours after
+filing without a triage decision. Use the rubric to determine its point value.
+
+Award finding credit to the team with the earliest eligible report of each root
+cause. Later reports of the same root cause earn zero and should link to the
+original. When a report is administratively refiled, record both links and
+retain the original eligible filing time. A later confirmation or fix does not
+award the finding credit again. Award repair credit once per distinct root
+cause, even if several pull requests or commits contribute to the fix. Apply
+the rubric to rejected reports. Students can tag course staff for a reply, but
+a tag is optional for scoring.
+
+Record each team's total audit points, credited distinct findings, and credited
+repairs. Sort by points descending, give tied teams the same rank, and skip
+the ranks occupied by the other tied teams.
 
 ## Design
 
