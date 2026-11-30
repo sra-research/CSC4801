@@ -272,7 +272,10 @@ code { color: #0A3069; }
 .lb tbody tr:last-child > * { border-bottom: 0; }
 .lb tbody tr:hover > * { background: var(--canvas-sub); }
 .lb .lb__num { text-align: right; font-variant-numeric: tabular-nums; }
-.lb thead img { vertical-align: middle; margin-inline-end: .25rem; }
+.lb__heading {
+  display: inline-flex; align-items: center; gap: .375rem;
+  white-space: nowrap; vertical-align: middle;
+}
 .lb-scroll { overflow-x: auto; }
 .lb-note { margin-top: 12px; color: var(--ink-soft); font-size: .9rem; }
 .lb__rank {
