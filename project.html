@@ -37,40 +37,39 @@
   </div>
 </section>
 
-<!-- ===================== LEADERBOARD ===================== -->
-<section class="section" style="padding-top:0">
+<section class="section" style="padding-top:0" aria-labelledby="leaderboard-title">
   <div class="wrap">
-    <div class="section__head reveal">
-      <span class="tag">Standings</span>
-      <h2>Leaderboard</h2>
-      <p>Results will appear here after the project competition.</p>
+    <div class="section__head">
+      <h2 id="leaderboard-title">Audit Leaderboard</h2>
+      <p>Standings as of <time datetime="2026-11-30T20:00:00+08:00">Nov 30, 2026, 20:00 Beijing time</time>. Daily cutoff: 20:00 Beijing time.</p>
     </div>
 
-    <div class="reveal" style="overflow-x:auto">
-      <table class="lb">
+    <div class="lb-scroll" tabindex="0" role="region" aria-labelledby="leaderboard-title">
+      <table class="lb" aria-labelledby="leaderboard-title">
         <thead>
           <tr>
-            <th style="width:64px">Rank</th>
-            <th>Team</th>
-            <th style="width:110px">Score</th>
-            <th style="width:130px">Notes</th>
+            <th scope="col">Rank</th>
+            <th scope="col">Team</th>
+            <th scope="col" class="lb__num">Total audit points</th>
+            <th scope="col" class="lb__num"><img src="assets/audit-attack.png" alt="" width="22" height="22" /> Successful attacks</th>
+            <th scope="col" class="lb__num"><img src="assets/audit-defense.png" alt="" width="22" height="22" /> Successful defenses</th>
           </tr>
         </thead>
         <tbody>
-          <tr><td class="lb__rank">1</td><td colspan="3" class="lb__empty">Awaiting results</td></tr>
-          <tr><td class="lb__rank">2</td><td colspan="3" class="lb__empty">Awaiting results</td></tr>
-          <tr><td class="lb__rank">3</td><td colspan="3" class="lb__empty">Awaiting results</td></tr>
-          <tr><td class="lb__rank">4</td><td colspan="3" class="lb__empty">Awaiting results</td></tr>
-          <tr><td class="lb__rank">5</td><td colspan="3" class="lb__empty">Awaiting results</td></tr>
-          <tr><td class="lb__rank">6</td><td colspan="3" class="lb__empty">Awaiting results</td></tr>
-          <tr><td class="lb__rank">7</td><td colspan="3" class="lb__empty">Awaiting results</td></tr>
-          <tr><td class="lb__rank">8</td><td colspan="3" class="lb__empty">Awaiting results</td></tr>
+          <tr><td class="lb__rank">1</td><th scope="row">Zzz</th><td class="lb__num">14</td><td class="lb__num">0</td><td class="lb__num">7</td></tr>
+          <tr><td class="lb__rank">2</td><th scope="row">SuperBall</th><td class="lb__num">13</td><td class="lb__num">5</td><td class="lb__num">4</td></tr>
+          <tr><td class="lb__rank">3</td><th scope="row">Accept All</th><td class="lb__num">11</td><td class="lb__num">4</td><td class="lb__num">3</td></tr>
+          <tr><td class="lb__rank">4</td><th scope="row">Pivot</th><td class="lb__num">10</td><td class="lb__num">9</td><td class="lb__num">0</td></tr>
+          <tr><td class="lb__rank">5</td><th scope="row">I Died of a Heart Attack</th><td class="lb__num">8</td><td class="lb__num">2</td><td class="lb__num">3</td></tr>
+          <tr><td class="lb__rank">6</td><th scope="row">Big Fat Fish</th><td class="lb__num">0</td><td class="lb__num">0</td><td class="lb__num">0</td></tr>
+          <tr><td class="lb__rank">6</td><th scope="row">Honk Honk</th><td class="lb__num">0</td><td class="lb__num">0</td><td class="lb__num">0</td></tr>
+          <tr><td class="lb__rank">6</td><th scope="row">Pairwise</th><td class="lb__num">0</td><td class="lb__num">0</td><td class="lb__num">0</td></tr>
+          <tr><td class="lb__rank">6</td><th scope="row">Recruiter Finder</th><td class="lb__num">0</td><td class="lb__num">0</td><td class="lb__num">0</td></tr>
+          <tr><td class="lb__rank">6</td><th scope="row">XYZ</th><td class="lb__num">0</td><td class="lb__num">0</td><td class="lb__num">0</td></tr>
         </tbody>
       </table>
     </div>
-
-    <p class="footer__mono">Template rows — replace each with the team name, score, and notes. Add or delete rows as needed.</p>
-
+    <p class="lb-note">Successful attacks count distinct confirmed findings. Successful defenses count credited repairs. Teams with equal audit points share a rank.</p>
   </div>
 </section>
 
