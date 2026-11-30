@@ -50,11 +50,13 @@ which draws a red left edge.
 Use the 20:00 Beijing time cutoff for each daily snapshot. Update the visible
 date and the `datetime` value in `project.html` together.
 
-Count finding and repair credit only after a student @mentions course staff on
-the GitHub issue and explicitly requests that credit. Track finding and repair
-requests separately, even when they are on the same issue. Apply the course
-rubric to each request and reply on the tagged issue with the decision or the
-reason it is pending.
+Review all audit issues. Count a finding for the reporting team when the target
+team confirms it, or when the report has been open for more than 25 hours after
+filing without a triage decision. Apply the rubric to determine its point value
+and count each distinct finding once, including after a repair or a later
+confirmation. Apply the rubric separately to repair credit and to rejected or
+duplicate reports. Students can tag course staff for a reply, but a tag is
+optional for scoring.
 
 Record each team's total audit points, credited distinct findings, and credited
 repairs. Sort by points descending, give tied teams the same rank, and skip
