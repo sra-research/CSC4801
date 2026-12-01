@@ -278,6 +278,13 @@ code { color: #0A3069; }
 }
 .lb-scroll { overflow-x: auto; }
 .lb-note { margin-top: 12px; color: var(--ink-soft); font-size: .9rem; }
+.lb-notice {
+  margin: 0 0 20px; padding: 14px 18px;
+  background: var(--tint-key); border: 1px solid var(--syn-key);
+  border-left-width: 4px; border-radius: 6px;
+  color: var(--ink); font-size: 1.05rem; line-height: 1.5;
+}
+.lb-notice strong { color: var(--syn-key); font-size: 1.15rem; }
 .lb__rank {
   font-family: var(--f-mono); font-weight: 700; color: var(--ink);
   border-right: 1px solid var(--line);
