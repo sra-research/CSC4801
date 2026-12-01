@@ -78,6 +78,10 @@ Record each team's total audit points, credited distinct findings, and credited
 repairs. Sort by points descending, give tied teams the same rank, and skip
 the ranks occupied by the other tied teams.
 
+### Recorded snapshots
+
+- [Dec 1, 2026 audit ledger](audits/2026-12-01.md) — PR #3 baseline plus reviewed Dec 1 08:00–20:00 Beijing requests tagging `@xyliu-cs`, with prior awards deduplicated. [Machine-readable data](audits/2026-12-01.json).
+
 ## Design
 
 GitHub Primer light theme on a neutral base: white canvas, `#F6F8FA` alt fills,
