@@ -52,7 +52,17 @@ date and the `datetime` value in `project.html` together.
 
 Review all audit issues. Count a finding for the reporting team when the target
 team confirms it, or when the report has been open for more than 25 hours after
-filing without a triage decision. Use the rubric to determine its point value.
+filing without a triage decision. Use the rubric to determine its point value:
+security and functional or performance bugs earn +2 each, and a valid repair
+earns +2.
+
+Score a finding or repair only after the claiming team requests the score in
+an issue comment that tags a TA (`@Weaverzhu` or `@xyliu-cs`). A finding
+request comes from the reporting team, and a repair request comes from the
+repairing team. The reporting team can request a finding as soon as the target
+team confirms it, without waiting for the fix. The confirmation or fix must
+happen before the snapshot cutoff. The tagged request can arrive later and
+still counts toward that snapshot.
 
 Award finding credit to the team with the earliest eligible report of each root
 cause. Later reports of the same root cause earn zero and should link to the
@@ -60,8 +70,9 @@ original. When a report is administratively refiled, record both links and
 retain the original eligible filing time. A later confirmation or fix does not
 award the finding credit again. Award repair credit once per distinct root
 cause, even if several pull requests or commits contribute to the fix. Apply
-the rubric to rejected reports. Students can tag course staff for a reply, but
-a tag is optional for scoring.
+the rubric to rejected reports. When a new report shows that a credited fix is
+incomplete or incorrect and the report is confirmed, remove that team's 2
+repair points and deduct a further 0.5 points.
 
 Record each team's total audit points, credited distinct findings, and credited
 repairs. Sort by points descending, give tied teams the same rank, and skip

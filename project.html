@@ -44,6 +44,8 @@
       <p>Standings as of <time datetime="2026-11-30T20:00:00+08:00">Nov 30, 2026, 20:00 Beijing time</time>. Daily cutoff: 20:00 Beijing time.</p>
     </div>
 
+    <p class="lb-notice" role="note"><strong>Only score requests that tag a TA are counted.</strong> To claim points for a finding or a repair, comment on the issue and @mention a TA (<code>@Weaverzhu</code> or <code>@xyliu-cs</code>). Points are not awarded for untagged requests.</p>
+
     <div class="lb-scroll" tabindex="0" role="region" aria-labelledby="leaderboard-title">
       <table class="lb" aria-labelledby="leaderboard-title">
         <thead>
@@ -57,10 +59,10 @@
         </thead>
         <tbody>
           <tr><td class="lb__rank">1</td><th scope="row">Zzz</th><td class="lb__num">14</td><td class="lb__num">0</td><td class="lb__num">7</td></tr>
-          <tr><td class="lb__rank">2</td><th scope="row">SuperBall</th><td class="lb__num">13</td><td class="lb__num">5</td><td class="lb__num">4</td></tr>
-          <tr><td class="lb__rank">3</td><th scope="row">Accept All</th><td class="lb__num">11</td><td class="lb__num">4</td><td class="lb__num">3</td></tr>
-          <tr><td class="lb__rank">4</td><th scope="row">Pivot</th><td class="lb__num">10</td><td class="lb__num">9</td><td class="lb__num">0</td></tr>
-          <tr><td class="lb__rank">5</td><th scope="row">I Died of a Heart Attack</th><td class="lb__num">8</td><td class="lb__num">2</td><td class="lb__num">3</td></tr>
+          <tr><td class="lb__rank">1</td><th scope="row">Accept All</th><td class="lb__num">14</td><td class="lb__num">4</td><td class="lb__num">3</td></tr>
+          <tr><td class="lb__rank">3</td><th scope="row">SuperBall</th><td class="lb__num">6</td><td class="lb__num">0</td><td class="lb__num">3</td></tr>
+          <tr><td class="lb__rank">4</td><th scope="row">I Died of a Heart Attack</th><td class="lb__num">4</td><td class="lb__num">2</td><td class="lb__num">0</td></tr>
+          <tr><td class="lb__rank">4</td><th scope="row">Pivot</th><td class="lb__num">4</td><td class="lb__num">2</td><td class="lb__num">0</td></tr>
           <tr><td class="lb__rank">6</td><th scope="row">Big Fat Fish</th><td class="lb__num">0</td><td class="lb__num">0</td><td class="lb__num">0</td></tr>
           <tr><td class="lb__rank">6</td><th scope="row">Honk Honk</th><td class="lb__num">0</td><td class="lb__num">0</td><td class="lb__num">0</td></tr>
           <tr><td class="lb__rank">6</td><th scope="row">Pairwise</th><td class="lb__num">0</td><td class="lb__num">0</td><td class="lb__num">0</td></tr>
@@ -69,7 +71,7 @@
         </tbody>
       </table>
     </div>
-    <p class="lb-note">The earliest eligible report of each root cause earns finding credit when the target team confirms it or when it remains open without a triage decision for more than 25 hours. Each root cause earns repair credit once under the course rubric. Teams with equal audit points share a rank.</p>
+    <p class="lb-note">The earliest eligible report of each root cause earns finding credit when the target team confirms it or when it remains open without a triage decision for more than 25 hours. Security, functional, and performance findings earn 2 points each, and each root cause earns repair credit once. A finding or repair counts only after the claiming team requests the score in an issue comment that tags a TA. The confirmation or fix must happen before the cutoff, and the request may follow later. Teams with equal audit points share a rank.</p>
   </div>
 </section>
 
