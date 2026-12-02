@@ -83,6 +83,7 @@ the ranks occupied by the other tied teams.
 
 ### Recorded snapshots
 
+- [Dec 2, 2026 audit ledger](audits/2026-12-02.md) — PR #5 baseline plus all reviewed Dec 1 20:00–Dec 2 20:00 Beijing requests tagging `@Weaverzhu` or `@xyliu-cs` (including the 11 Dec 1 post-20:00 rollovers, 3 Dec 1 edited repair tags, and 4 reconciled Nov 30–Dec 1 overnight repair requests), with prior awards deduplicated. [Machine-readable data](audits/2026-12-02.json).
 - [Dec 1, 2026 audit ledger](audits/2026-12-01.md) — PR #3 baseline plus the reviewed Dec 1 batch tagging `@xyliu-cs`, corrected on Dec 2 to include the two overnight requests under the Nov 30 20:00–Dec 1 20:00 Beijing window, with prior awards deduplicated. [Machine-readable data](audits/2026-12-01.json).
 
 ## Design
