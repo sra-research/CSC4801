@@ -60,12 +60,15 @@ security and functional or performance bugs earn +2 each, and a valid repair
 earns +2. There is no upper point cap; retain the full cumulative total.
 
 Score a finding or repair only after the claiming team requests the score in
-an issue comment that tags a TA (`@Weaverzhu` or `@xyliu-cs`). A finding
-request comes from the reporting team, and a repair request comes from the
-repairing team. The reporting team can request a finding as soon as the target
-team confirms it, without waiting for the fix. The confirmation or fix must
-happen before the snapshot cutoff. The tagged request can arrive later and
-still counts toward that snapshot.
+the issue body or a comment tagging `@Weaverzhu` or `@xyliu-cs`. Assign the
+finding (attack) to the window when the reporting team first tags a TA to
+claim it. Assign the repair (defense) independently using the repairing
+team's own tagged request. If an edit first adds the tag or the score claim,
+use the verified time of that edit. A repeat ping keeps the original window.
+Confirmation or valid untriaged expiry for a finding, and merge to `main` for
+a repair, determine eligibility at the cutoff. For example, an attack request
+at 20:00:00 Beijing time falls in the window ending that day; a defense
+request for the same issue at 20:00:01 falls in the next window.
 
 Award finding credit to the team with the earliest eligible report of each root
 cause. Later reports of the same root cause earn zero and should link to the
