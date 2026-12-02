@@ -60,12 +60,15 @@ security and functional or performance bugs earn +2 each, and a valid repair
 earns +2. There is no upper point cap; retain the full cumulative total.
 
 Score a finding or repair only after the claiming team requests the score in
-an issue comment that tags a TA (`@Weaverzhu` or `@xyliu-cs`). A finding
-request comes from the reporting team, and a repair request comes from the
-repairing team. The reporting team can request a finding as soon as the target
-team confirms it, without waiting for the fix. The confirmation or fix must
-happen before the snapshot cutoff. The tagged request can arrive later and
-still counts toward that snapshot.
+the issue body or a comment tagging `@Weaverzhu` or `@xyliu-cs`. Assign the
+finding (attack) to the window when the reporting team first tags a TA to
+claim it. Assign the repair (defense) independently using the repairing
+team's own tagged request. If an edit first adds the tag or the score claim,
+use the verified time of that edit. A repeat ping keeps the original window.
+Confirmation or valid untriaged expiry for a finding, and merge to `main` for
+a repair, determine eligibility at the cutoff. For example, an attack request
+at 20:00:00 Beijing time falls in the window ending that day; a defense
+request for the same issue at 20:00:01 falls in the next window.
 
 Award finding credit to the team with the earliest eligible report of each root
 cause. Later reports of the same root cause earn zero and should link to the
@@ -81,8 +84,11 @@ Record each team's total audit points, credited distinct findings, and credited
 repairs. Sort by points descending, give tied teams the same rank, and skip
 the ranks occupied by the other tied teams.
 
+For a disputed report, record the course requirement or the filing-commit team specification, the expected output, and the observed result. Evaluate the Finding and Repair independently. A Hold or duplicate earns zero. A final invalid report or incorrect repair claim incurs a 0.5 deduction once. A scope correction removes only the award and its success count. Date any later final ruling separately from the cutoff evidence.
+
 ### Recorded snapshots
 
+- [Dec 2, 2026 audit ledger](audits/2026-12-02.md) — PR #5 baseline plus all reviewed Dec 1 20:00–Dec 2 20:00 Beijing requests tagging `@Weaverzhu` or `@xyliu-cs` (including the 11 Dec 1 post-20:00 rollovers, 3 Dec 1 edited repair tags, and 4 reconciled Nov 30–Dec 1 overnight repair requests), with filing-time specification review, itemized historical corrections and separate post-cutoff adjudications. [Machine-readable data](audits/2026-12-02.json).
 - [Dec 1, 2026 audit ledger](audits/2026-12-01.md) — PR #3 baseline plus the reviewed Dec 1 batch tagging `@xyliu-cs`, corrected on Dec 2 to include the two overnight requests under the Nov 30 20:00–Dec 1 20:00 Beijing window, with prior awards deduplicated. [Machine-readable data](audits/2026-12-01.json).
 
 ## Design

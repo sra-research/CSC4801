@@ -41,7 +41,7 @@
   <div class="wrap">
     <div class="section__head">
       <h2 id="leaderboard-title">Audit Leaderboard</h2>
-      <p>Standings as of <time datetime="2026-12-01T20:00:00+08:00">Dec 1, 2026, 20:00 Beijing time</time>. Daily cutoff: 20:00 Beijing time.</p>
+      <p>Standings as of <time datetime="2026-12-02T20:00:00+08:00">Dec 2, 2026, 20:00 Beijing time</time>. Daily cutoff: 20:00 Beijing time.</p>
     </div>
 
     <p class="lb-notice" role="note"><strong>Only score requests that tag a TA are counted.</strong> To claim points for a finding or a repair, comment on the issue and @mention a TA (<code>@Weaverzhu</code> or <code>@xyliu-cs</code>). Points are not awarded for untagged requests.</p>
@@ -58,21 +58,21 @@
           </tr>
         </thead>
         <tbody>
-          <tr><td class="lb__rank">1</td><th scope="row">Recruiter Finder</th><td class="lb__num">28</td><td class="lb__num">0</td><td class="lb__num">14</td></tr>
-          <tr><td class="lb__rank">2</td><th scope="row">I Died of a Heart Attack</th><td class="lb__num">22</td><td class="lb__num">10</td><td class="lb__num">1</td></tr>
-          <tr><td class="lb__rank">3</td><th scope="row">Accept All</th><td class="lb__num">18</td><td class="lb__num">6</td><td class="lb__num">3</td></tr>
-          <tr><td class="lb__rank">4</td><th scope="row">Zzz</th><td class="lb__num">16</td><td class="lb__num">1</td><td class="lb__num">7</td></tr>
-          <tr><td class="lb__rank">5</td><th scope="row">Honk Honk</th><td class="lb__num">10</td><td class="lb__num">0</td><td class="lb__num">5</td></tr>
-          <tr><td class="lb__rank">6</td><th scope="row">Pairwise</th><td class="lb__num">8</td><td class="lb__num">0</td><td class="lb__num">4</td></tr>
-          <tr><td class="lb__rank">6</td><th scope="row">Pivot</th><td class="lb__num">8</td><td class="lb__num">3</td><td class="lb__num">1</td></tr>
-          <tr><td class="lb__rank">6</td><th scope="row">SuperBall</th><td class="lb__num">8</td><td class="lb__num">0</td><td class="lb__num">4</td></tr>
-          <tr><td class="lb__rank">9</td><th scope="row">Big Fat Fish</th><td class="lb__num">0</td><td class="lb__num">0</td><td class="lb__num">0</td></tr>
-          <tr><td class="lb__rank">9</td><th scope="row">XYZ</th><td class="lb__num">0</td><td class="lb__num">0</td><td class="lb__num">0</td></tr>
+          <tr><td class="lb__rank">1</td><th scope="row">Pivot</th><td class="lb__num">56</td><td class="lb__num">26</td><td class="lb__num">2</td></tr>
+          <tr><td class="lb__rank">2</td><th scope="row">Recruiter Finder</th><td class="lb__num">40</td><td class="lb__num">0</td><td class="lb__num">20</td></tr>
+          <tr><td class="lb__rank">3</td><th scope="row">Accept All</th><td class="lb__num">32</td><td class="lb__num">12</td><td class="lb__num">4</td></tr>
+          <tr><td class="lb__rank">3</td><th scope="row">Zzz</th><td class="lb__num">32</td><td class="lb__num">9</td><td class="lb__num">7</td></tr>
+          <tr><td class="lb__rank">5</td><th scope="row">I Died of a Heart Attack</th><td class="lb__num">30</td><td class="lb__num">10</td><td class="lb__num">5</td></tr>
+          <tr><td class="lb__rank">6</td><th scope="row">SuperBall</th><td class="lb__num">26</td><td class="lb__num">5</td><td class="lb__num">8</td></tr>
+          <tr><td class="lb__rank">7</td><th scope="row">Honk Honk</th><td class="lb__num">15.5</td><td class="lb__num">0</td><td class="lb__num">8</td></tr>
+          <tr><td class="lb__rank">8</td><th scope="row">XYZ</th><td class="lb__num">10</td><td class="lb__num">1</td><td class="lb__num">4</td></tr>
+          <tr><td class="lb__rank">9</td><th scope="row">Pairwise</th><td class="lb__num">8</td><td class="lb__num">0</td><td class="lb__num">4</td></tr>
+          <tr><td class="lb__rank">10</td><th scope="row">Big Fat Fish</th><td class="lb__num">4</td><td class="lb__num">0</td><td class="lb__num">2</td></tr>
         </tbody>
       </table>
     </div>
-    <p class="lb-note">The earliest eligible report of each root cause earns finding credit when the target team confirms it or when it remains open without a triage decision for more than 25 hours. Security, functional, and performance findings earn 2 points each, and each root cause earns repair credit once. A finding or repair counts only after the claiming team requests the score in an issue comment that tags a TA. The confirmation or fix must happen before the cutoff, and the request may follow later. Teams with equal audit points share a rank.</p>
-    <p class="lb-note">This update adds the reviewed Nov 30 to Dec 1 requests tagging @xyliu-cs to the Nov 30 baseline. Prior awards are counted once. <a href="https://github.com/sra-research/CSC4801/blob/main/audits/2026-12-01.md">View the audit ledger and held requests</a>.</p>
+    <p class="lb-note">The earliest eligible report of each root cause earns finding credit when the target team confirms it or when it remains open without a triage decision for more than 25 hours. Security, functional, and performance findings earn 2 points each, and each root cause earns repair credit once. Each finding (attack) belongs to the window when the reporting team first tags a TA to claim it. Each repair (defense) uses the repairing team’s own tagged request time. The daily window includes requests made exactly at 20:00 Beijing time. Teams with equal audit points share a rank.</p>
+    <p class="lb-note">This update adds reviewed Dec 1 20:00 to Dec 2 20:00 requests (plus 4 reconciled Nov 30–Dec 1 overnight repair requests) tagging @Weaverzhu or @xyliu-cs to the Dec 1 baseline. The ledger itemizes corrections to previous awards and the incorrect repair claim. <a href="https://github.com/sra-research/CSC4801/blob/main/audits/2026-12-02.md">View the audit ledger and held requests</a>.</p>
   </div>
 </section>
 
