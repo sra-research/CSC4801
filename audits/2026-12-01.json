@@ -1,11 +1,11 @@
 {
   "snapshot_beijing": "2026-12-01T20:00:00+08:00",
-  "request_window": "2026-12-01 08:00:00–20:00:00 UTC+08:00",
-  "scope": "Issue-body and issue-comment mentions of @xyliu-cs; request creation time determines inclusion. PR review comments are outside the requested issue scope.",
+  "request_window": "2026-11-30 20:00:00–2026-12-01 20:00:00 UTC+08:00",
+  "scope": "Issue-body and issue-comment mentions of @xyliu-cs; daily request collection runs from the previous day at 20:00 to the current day at 20:00 Beijing time. This correction adds the two specified overnight requests to PR #4’s reviewed batch; it is not a new exhaustive historical crawl. PR review comments are outside scope.",
   "review_method": "Static source/diff and regression-test inspection plus published CI/maintainer evidence. No target application was executed locally.",
   "baseline_pr": "https://github.com/sra-research/CSC4801/pull/3",
   "baseline_head_sha": "932a38c0dd603269aaf6523203dc84a971e3434d",
-  "scoring": "Findings and repairs +2 each; PR #3 credits retained and deduplicated; holds add zero, with no invalid-report penalty. Component capped at 0–30; no team reaches the cap.",
+  "scoring": "Findings and repairs +2 each; PR #3 credits retained and deduplicated; holds add zero, with no invalid-report penalty. There is no upper point cap.",
   "baseline_credits": [
     {
       "repository": "XiangCheng66/CSC4801_Team_superball",
@@ -253,6 +253,15 @@
       "rank": 6
     },
     {
+      "team": "Pivot",
+      "baseline_points": 4,
+      "added_points": 4,
+      "total_points": 8,
+      "attacks": 3,
+      "defenses": 1,
+      "rank": 6
+    },
+    {
       "team": "SuperBall",
       "baseline_points": 6,
       "added_points": 2,
@@ -260,15 +269,6 @@
       "attacks": 0,
       "defenses": 4,
       "rank": 6
-    },
-    {
-      "team": "Pivot",
-      "baseline_points": 4,
-      "added_points": 0,
-      "total_points": 4,
-      "attacks": 2,
-      "defenses": 0,
-      "rank": 8
     },
     {
       "team": "Big Fat Fish",
@@ -928,6 +928,44 @@
       "already_credited_in_pr3": false,
       "incremental_points": 2,
       "confirmation_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/issues/25#issuecomment-7311433234"
+    },
+    {
+      "request_id": 7285481506,
+      "request_time_beijing": "2026-12-01 00:57:00",
+      "request_created_utc": "2026-11-30T16:57:00Z",
+      "request_updated_utc": "2026-11-30T16:57:00Z",
+      "requester": "LiWenkai19",
+      "repository": "LiWenkai19/CSC4801_Team_Pivot",
+      "issue_number": 25,
+      "issue_title": "[AUDIT] Unpaired UTF-16 surrogates (e.g. \\ud800) in DatabaseText / ProfileText fields crash with unhandled HTTP 500 UnicodeEncodeError",
+      "issue_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/issues/25",
+      "attack_team": "I Died of a Heart Attack",
+      "defense_team": "Pivot",
+      "request_type": "Repair",
+      "beneficiary": "Pivot",
+      "requested_points": 2,
+      "rate_if_eligible": 2,
+      "recommended_points": 2,
+      "decision": "Confirmed +2",
+      "hold_reason": "",
+      "classification": "Functional",
+      "fix_verdict": "Supported",
+      "fix_review": "Shared text validators reject unpaired UTF-16 surrogates before PostgreSQL encoding; valid Unicode still passes.",
+      "regression_evidence": "Boundary surrogate tests plus wire-level 422/no-write and valid-Unicode round-trip tests; main Docker/PostgreSQL CI passed.",
+      "fix_commit_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/commit/95221b04900fa687f5f244407a1bcf55eef8aafb",
+      "fix_commit": "95221b04900fa687f5f244407a1bcf55eef8aafb",
+      "main_commit": "95221b04900fa687f5f244407a1bcf55eef8aafb",
+      "pr_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/pull/32",
+      "pr_merged_at": "2026-11-30T16:54:06Z",
+      "ci_assessment": "Verified successful test/build CI on main",
+      "ci_urls": [
+        "https://github.com/LiWenkai19/CSC4801_Team_Pivot/actions/runs/46467185797",
+        "https://github.com/LiWenkai19/CSC4801_Team_Pivot/actions/runs/46467185707"
+      ],
+      "request_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/issues/25#issuecomment-7285481506",
+      "already_credited_in_pr3": false,
+      "incremental_points": 2,
+      "confirmation_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/issues/25#issuecomment-7333340042"
     },
     {
       "request_id": 7302348491,
@@ -2112,6 +2150,43 @@
       "confirmation_url": "https://github.com/fatmmouse/CSC4801_Team_Pairwise/issues/5#issuecomment-7311449857"
     },
     {
+      "request_id": 7285160232,
+      "request_time_beijing": "2026-12-01 00:44:42",
+      "request_created_utc": "2026-11-30T16:44:42Z",
+      "request_updated_utc": "2026-11-30T16:44:42Z",
+      "requester": "LiWenkai19",
+      "repository": "fatmmouse/CSC4801_Team_Pairwise",
+      "issue_number": 5,
+      "issue_title": "[AUDIT] Slot creation returns 500 for UTC offsets of 16:00 or more",
+      "issue_url": "https://github.com/fatmmouse/CSC4801_Team_Pairwise/issues/5",
+      "attack_team": "Pivot",
+      "defense_team": "Pairwise",
+      "request_type": "Finding",
+      "beneficiary": "Pivot",
+      "requested_points": 1,
+      "rate_if_eligible": 2,
+      "recommended_points": 2,
+      "decision": "Confirmed +2",
+      "hold_reason": "",
+      "classification": "Functional",
+      "fix_verdict": "Supported",
+      "fix_review": "Rejects absolute timezone offsets of 16 hours or more before persistence.",
+      "regression_evidence": "Boundary tests accept +/-15:59 and reject +/-16:00/+23:59 without writes; Docker/PostgreSQL verify job passed. #1/#5 are one root cause.",
+      "fix_commit_url": "https://github.com/fatmmouse/CSC4801_Team_Pairwise/commit/fd0b39b04b2d66623d5e1e3e4af1fd8628539753",
+      "fix_commit": "fd0b39b04b2d66623d5e1e3e4af1fd8628539753",
+      "main_commit": "fd0b39b04b2d66623d5e1e3e4af1fd8628539753",
+      "pr_url": "https://github.com/fatmmouse/CSC4801_Team_Pairwise/pull/6",
+      "pr_merged_at": "2026-11-30T15:37:12Z",
+      "ci_assessment": "Verified successful test/build CI on main",
+      "ci_urls": [
+        "https://github.com/fatmmouse/CSC4801_Team_Pairwise/actions/runs/46452415703"
+      ],
+      "request_url": "https://github.com/fatmmouse/CSC4801_Team_Pairwise/issues/5#issuecomment-7285160232",
+      "already_credited_in_pr3": false,
+      "incremental_points": 2,
+      "confirmation_url": "https://github.com/fatmmouse/CSC4801_Team_Pairwise/issues/5#issuecomment-7333339347"
+    },
+    {
       "request_id": 7300531126,
       "request_time_beijing": "2026-12-01 12:14:49",
       "request_created_utc": "2026-12-01T04:14:49Z",
@@ -2183,22 +2258,6 @@
     }
   ],
   "excluded_same_day_requests": [
-    {
-      "defense_team": "Pairwise",
-      "issue_url": "https://github.com/fatmmouse/CSC4801_Team_Pairwise/issues/5",
-      "number": 5,
-      "request_url": "https://github.com/fatmmouse/CSC4801_Team_Pairwise/issues/5#issuecomment-7285160232",
-      "beijing_time": "2026-12-01 00:44:42",
-      "reason": "Before 08:00 start"
-    },
-    {
-      "defense_team": "Pivot",
-      "issue_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/issues/25",
-      "number": 25,
-      "request_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/issues/25#issuecomment-7285481506",
-      "beijing_time": "2026-12-01 00:57:00",
-      "reason": "Before 08:00 start"
-    },
     {
       "defense_team": "Honk Honk",
       "issue_url": "https://github.com/Insomnique/CSC4801_Team_Honk_Honk/issues/14",
@@ -2287,5 +2346,18 @@
       "beijing_time": "2026-12-01 20:02:25",
       "reason": "After 20:00 cutoff"
     }
-  ]
+  ],
+  "request_window_utc": {
+    "after": "2026-11-30T12:00:00Z",
+    "through": "2026-12-01T12:00:00Z"
+  },
+  "correction": {
+    "date_beijing": "2026-12-02",
+    "request_ids": [
+      7285160232,
+      7285481506
+    ],
+    "points_added": 4,
+    "reason": "Include the two overnight requests in the Dec 1 snapshot; use full 20:00–20:00 daily windows and no upper point cap."
+  }
 }

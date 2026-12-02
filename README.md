@@ -47,14 +47,17 @@ which draws a red left edge.
 
 ## Updating the leaderboard
 
-Use the 20:00 Beijing time cutoff for each daily snapshot. Update the visible
-date and the `datetime` value in `project.html` together.
+Collect score requests over a full day: after the previous day’s 20:00 through
+the current day’s 20:00 Beijing time (UTC+8). Include overnight requests; there
+is no 08:00 morning cutoff. The start is exclusive and the end inclusive so
+each request belongs to one daily collection window. Update the visible date
+and the `datetime` value in `project.html` together.
 
 Review all audit issues. Count a finding for the reporting team when the target
 team confirms it, or when the report has been open for more than 25 hours after
 filing without a triage decision. Use the rubric to determine its point value:
 security and functional or performance bugs earn +2 each, and a valid repair
-earns +2.
+earns +2. There is no upper point cap; retain the full cumulative total.
 
 Score a finding or repair only after the claiming team requests the score in
 an issue comment that tags a TA (`@Weaverzhu` or `@xyliu-cs`). A finding
@@ -80,7 +83,7 @@ the ranks occupied by the other tied teams.
 
 ### Recorded snapshots
 
-- [Dec 1, 2026 audit ledger](audits/2026-12-01.md) — PR #3 baseline plus reviewed Dec 1 08:00–20:00 Beijing requests tagging `@xyliu-cs`, with prior awards deduplicated. [Machine-readable data](audits/2026-12-01.json).
+- [Dec 1, 2026 audit ledger](audits/2026-12-01.md) — PR #3 baseline plus the reviewed Dec 1 batch tagging `@xyliu-cs`, corrected on Dec 2 to include the two overnight requests under the Nov 30 20:00–Dec 1 20:00 Beijing window, with prior awards deduplicated. [Machine-readable data](audits/2026-12-01.json).
 
 ## Design
 
