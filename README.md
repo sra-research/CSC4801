@@ -88,6 +88,7 @@ For a disputed report, record the course requirement or the filing-commit team s
 
 ### Recorded snapshots
 
+- [Dec 3, 2026 audit ledger](audits/2026-12-03.md) — PR #7 baseline and reviewed Dec 2 20:00–Dec 3 20:00 Beijing requests tagging either TA. [Machine-readable data](audits/2026-12-03.json).
 - [Dec 2, 2026 audit ledger](audits/2026-12-02.md) — PR #5 baseline plus all reviewed Dec 1 20:00–Dec 2 20:00 Beijing requests tagging `@Weaverzhu` or `@xyliu-cs` (including the 11 Dec 1 post-20:00 rollovers, 3 Dec 1 edited repair tags, and 4 reconciled Nov 30–Dec 1 overnight repair requests), with filing-time specification review, itemized historical corrections and separate post-cutoff adjudications. [Machine-readable data](audits/2026-12-02.json).
 - [Dec 1, 2026 audit ledger](audits/2026-12-01.md) — PR #3 baseline plus the reviewed Dec 1 batch tagging `@xyliu-cs`, corrected on Dec 2 to include the two overnight requests under the Nov 30 20:00–Dec 1 20:00 Beijing window, with prior awards deduplicated. [Machine-readable data](audits/2026-12-01.json).
 
