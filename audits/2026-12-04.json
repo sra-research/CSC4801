@@ -3852,7 +3852,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/25",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/23#issuecomment-7413189979",
       "already_credited": false,
       "prior_hold_reason": "Filing SPEC L164, with FP-ARCH-1: the portal static-file handler returned 500 where the documented routine requires 404. The report and tagged claim lack host OS and Docker version. Supply both for the original run."
     },
@@ -3950,7 +3950,7 @@
       "fix_pr_or_commit_url": null,
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Pittanympha/CSC4801_Team_Big_Fat_Fish/issues/4#issuecomment-7413191482",
       "already_credited": false,
       "prior_hold_reason": "Prior Dec 1 Hold revisited after defender 034ctp confirmed and fixed the NUL-byte CHECK constraint HTTP 500 on 2026-12-02 17:41:19 BJ. Reporter eanjie posted no new comment or Docker/OS supplement; original report contains only curl commands against http://127.0.0.1:8000 with no OS/Docker versions or container setup/reset commands."
     },
@@ -3983,7 +3983,7 @@
       "fix_pr_or_commit_url": null,
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Pittanympha/CSC4801_Team_Big_Fat_Fish/issues/5#issuecomment-7413192638",
       "already_credited": false,
       "prior_hold_reason": "Prior Dec 1 Hold revisited after defender 034ctp confirmed and repaired #5 in b1227eac on 2026-12-02 17:41:21 BJ. Reporter eanjie posted no supplemental Docker reproduction after explicitly stating the original test ran in a non-Docker Python venv."
     },
@@ -4016,7 +4016,7 @@
       "fix_pr_or_commit_url": "https://github.com/fatmmouse/CSC4801_Team_Pairwise/pull/6",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/fatmmouse/CSC4801_Team_Pairwise/issues/2#issuecomment-7413194043",
       "already_credited": false,
       "prior_hold_reason": "Original report has curl/jq replay but omits OS and Docker versions requested by Pairwise; no new reporter comments or edits since Dec 1."
     },
@@ -4049,7 +4049,7 @@
       "fix_pr_or_commit_url": "https://github.com/fatmmouse/CSC4801_Team_Pairwise/pull/6",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/fatmmouse/CSC4801_Team_Pairwise/issues/3#issuecomment-7413195192",
       "already_credited": false,
       "prior_hold_reason": "Report explicitly ran in a host Python venv against local PostgreSQL 16 without Docker and still contains the placeholder '[REPLACE this line with your own Docker version and OS]'; no supplement posted."
     },
@@ -4082,7 +4082,7 @@
       "fix_pr_or_commit_url": null,
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Pittanympha/CSC4801_Team_Big_Fat_Fish/issues/37#issuecomment-7413196219",
       "already_credited": false
     },
     {
@@ -4114,7 +4114,7 @@
       "fix_pr_or_commit_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/pull/74",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/issues/52#issuecomment-7413197552",
       "already_credited": false
     },
     {
@@ -4210,7 +4210,7 @@
       "fix_pr_or_commit_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/pull/52",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/issues/47#issuecomment-7413198723",
       "already_credited": false
     },
     {
@@ -4274,7 +4274,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/72",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/36#issuecomment-7413200078",
       "already_credited": false
     },
     {
@@ -4306,7 +4306,7 @@
       "fix_pr_or_commit_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/pull/74",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/issues/53#issuecomment-7413201472",
       "already_credited": false
     },
     {
@@ -4338,7 +4338,7 @@
       "fix_pr_or_commit_url": "https://github.com/WilliamJokuS/CSC4801_Team_I_Died_of_a_HeartAttack/pull/36",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/WilliamJokuS/CSC4801_Team_I_Died_of_a_HeartAttack/issues/27#issuecomment-7413202867",
       "already_credited": false
     },
     {
@@ -4434,7 +4434,7 @@
       "fix_pr_or_commit_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/pull/52",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/issues/48#issuecomment-7413205830",
       "already_credited": false
     },
     {
@@ -4466,7 +4466,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/74",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/37#issuecomment-7413206990",
       "already_credited": false
     },
     {
@@ -4498,7 +4498,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/76",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/38#issuecomment-7413208237",
       "already_credited": false
     },
     {
@@ -4530,7 +4530,7 @@
       "fix_pr_or_commit_url": "https://github.com/Insomnique/CSC4801_Team_Honk_Honk/pull/113",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Insomnique/CSC4801_Team_Honk_Honk/issues/62#issuecomment-7413209423",
       "already_credited": false
     },
     {
@@ -4562,7 +4562,7 @@
       "fix_pr_or_commit_url": "https://github.com/Arvin-Chaser/CSC4801_TeamZzz/pull/56",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Arvin-Chaser/CSC4801_TeamZzz/issues/34#issuecomment-7413210972",
       "already_credited": false
     },
     {
@@ -4594,7 +4594,7 @@
       "fix_pr_or_commit_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/pull/78",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/issues/54#issuecomment-7413212388",
       "already_credited": false
     },
     {
@@ -4626,7 +4626,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/76",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/39#issuecomment-7413215403",
       "already_credited": false
     },
     {
@@ -4658,7 +4658,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/76",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/40#issuecomment-7413216561",
       "already_credited": false
     },
     {
@@ -4690,7 +4690,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/89",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/41#issuecomment-7413217949",
       "already_credited": false
     },
     {
@@ -4818,7 +4818,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/76",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/44#issuecomment-7413219072",
       "already_credited": false
     },
     {
@@ -4850,7 +4850,7 @@
       "fix_pr_or_commit_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/pull/52",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/issues/49#issuecomment-7413220241",
       "already_credited": false
     },
     {
@@ -4882,7 +4882,7 @@
       "fix_pr_or_commit_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/pull/52",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/issues/50#issuecomment-7413221313",
       "already_credited": false
     },
     {
@@ -5010,7 +5010,7 @@
       "fix_pr_or_commit_url": null,
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Pittanympha/CSC4801_Team_Big_Fat_Fish/issues/38#issuecomment-7413222528",
       "already_credited": false
     },
     {
@@ -5042,7 +5042,7 @@
       "fix_pr_or_commit_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/pull/78",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/issues/55#issuecomment-7413224346",
       "already_credited": false
     },
     {
@@ -5074,7 +5074,7 @@
       "fix_pr_or_commit_url": "https://github.com/Insomnique/CSC4801_Team_Honk_Honk/pull/104",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Insomnique/CSC4801_Team_Honk_Honk/issues/66#issuecomment-7413226026",
       "already_credited": false
     },
     {
@@ -5458,7 +5458,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/89",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/50#issuecomment-7413227155",
       "already_credited": false
     },
     {
@@ -5490,7 +5490,7 @@
       "fix_pr_or_commit_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/pull/52",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/issues/51#issuecomment-7413228542",
       "already_credited": false
     },
     {
@@ -5522,7 +5522,7 @@
       "fix_pr_or_commit_url": null,
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/WilliamJokuS/CSC4801_Team_I_Died_of_a_HeartAttack/issues/28#issuecomment-7413229977",
       "already_credited": false
     },
     {
@@ -5554,7 +5554,7 @@
       "fix_pr_or_commit_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/pull/52",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/issues/47#issuecomment-7413198723",
       "already_credited": false
     },
     {
@@ -5586,7 +5586,7 @@
       "fix_pr_or_commit_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/pull/52",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/issues/48#issuecomment-7413205830",
       "already_credited": false
     },
     {
@@ -5682,7 +5682,7 @@
       "fix_pr_or_commit_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/pull/52",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/issues/51#issuecomment-7413228542",
       "already_credited": false
     },
     {
@@ -5714,7 +5714,7 @@
       "fix_pr_or_commit_url": null,
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Pittanympha/CSC4801_Team_Big_Fat_Fish/issues/29#issuecomment-7413231160",
       "already_credited": false
     },
     {
@@ -5746,7 +5746,7 @@
       "fix_pr_or_commit_url": "https://github.com/fatmmouse/CSC4801_Team_Pairwise/pull/30",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/fatmmouse/CSC4801_Team_Pairwise/issues/24#issuecomment-7413232517",
       "already_credited": false
     },
     {
@@ -5778,7 +5778,7 @@
       "fix_pr_or_commit_url": "https://github.com/fatmmouse/CSC4801_Team_Pairwise/pull/30",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/fatmmouse/CSC4801_Team_Pairwise/issues/25#issuecomment-7413233973",
       "already_credited": false
     },
     {
@@ -5810,7 +5810,7 @@
       "fix_pr_or_commit_url": "https://github.com/fatmmouse/CSC4801_Team_Pairwise/pull/30",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/fatmmouse/CSC4801_Team_Pairwise/issues/26#issuecomment-7413235362",
       "already_credited": false
     },
     {
@@ -5874,7 +5874,7 @@
       "fix_pr_or_commit_url": "https://github.com/fatmmouse/CSC4801_Team_Pairwise/pull/30",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/fatmmouse/CSC4801_Team_Pairwise/issues/28#issuecomment-7413236701",
       "already_credited": false
     },
     {
@@ -5906,7 +5906,7 @@
       "fix_pr_or_commit_url": "https://github.com/fatmmouse/CSC4801_Team_Pairwise/pull/30",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/fatmmouse/CSC4801_Team_Pairwise/issues/29#issuecomment-7413239338",
       "already_credited": false
     },
     {
@@ -5938,7 +5938,7 @@
       "fix_pr_or_commit_url": null,
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Pittanympha/CSC4801_Team_Big_Fat_Fish/issues/28#issuecomment-7413241506",
       "already_credited": false
     },
     {
@@ -6226,7 +6226,7 @@
       "fix_pr_or_commit_url": null,
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/WilliamJokuS/CSC4801_Team_I_Died_of_a_HeartAttack/issues/34#issuecomment-7413243345",
       "already_credited": false
     },
     {
@@ -6258,7 +6258,7 @@
       "fix_pr_or_commit_url": null,
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/WilliamJokuS/CSC4801_Team_I_Died_of_a_HeartAttack/issues/33#issuecomment-7413244371",
       "already_credited": false
     },
     {
@@ -6290,7 +6290,7 @@
       "fix_pr_or_commit_url": "https://github.com/WilliamJokuS/CSC4801_Team_I_Died_of_a_HeartAttack/pull/36",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/WilliamJokuS/CSC4801_Team_I_Died_of_a_HeartAttack/issues/32#issuecomment-7413245532",
       "already_credited": false
     },
     {
@@ -6322,7 +6322,7 @@
       "fix_pr_or_commit_url": "https://github.com/WilliamJokuS/CSC4801_Team_I_Died_of_a_HeartAttack/pull/36",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/WilliamJokuS/CSC4801_Team_I_Died_of_a_HeartAttack/issues/31#issuecomment-7413246655",
       "already_credited": false
     },
     {
@@ -6354,7 +6354,7 @@
       "fix_pr_or_commit_url": null,
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/WilliamJokuS/CSC4801_Team_I_Died_of_a_HeartAttack/issues/30#issuecomment-7413247929",
       "already_credited": false
     },
     {
@@ -6386,7 +6386,7 @@
       "fix_pr_or_commit_url": null,
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/WilliamJokuS/CSC4801_Team_I_Died_of_a_HeartAttack/issues/29#issuecomment-7413249371",
       "already_credited": false
     },
     {
@@ -6418,7 +6418,7 @@
       "fix_pr_or_commit_url": "https://github.com/fatmmouse/CSC4801_Team_Pairwise/pull/30",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/fatmmouse/CSC4801_Team_Pairwise/issues/29#issuecomment-7413239338",
       "already_credited": false
     },
     {
@@ -6450,7 +6450,7 @@
       "fix_pr_or_commit_url": "https://github.com/fatmmouse/CSC4801_Team_Pairwise/pull/30",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/fatmmouse/CSC4801_Team_Pairwise/issues/28#issuecomment-7413236701",
       "already_credited": false
     },
     {
@@ -6482,7 +6482,7 @@
       "fix_pr_or_commit_url": "https://github.com/fatmmouse/CSC4801_Team_Pairwise/pull/30",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/fatmmouse/CSC4801_Team_Pairwise/issues/27#issuecomment-7413250681",
       "already_credited": false
     },
     {
@@ -6514,7 +6514,7 @@
       "fix_pr_or_commit_url": "https://github.com/fatmmouse/CSC4801_Team_Pairwise/pull/30",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/fatmmouse/CSC4801_Team_Pairwise/issues/26#issuecomment-7413235362",
       "already_credited": false
     },
     {
@@ -6546,7 +6546,7 @@
       "fix_pr_or_commit_url": "https://github.com/fatmmouse/CSC4801_Team_Pairwise/pull/30",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/fatmmouse/CSC4801_Team_Pairwise/issues/25#issuecomment-7413233973",
       "already_credited": false
     },
     {
@@ -6578,7 +6578,7 @@
       "fix_pr_or_commit_url": "https://github.com/fatmmouse/CSC4801_Team_Pairwise/pull/30",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/fatmmouse/CSC4801_Team_Pairwise/issues/24#issuecomment-7413232517",
       "already_credited": false
     },
     {
@@ -6610,7 +6610,7 @@
       "fix_pr_or_commit_url": null,
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Pittanympha/CSC4801_Team_Big_Fat_Fish/issues/42#issuecomment-7413252121",
       "already_credited": false
     },
     {
@@ -6642,7 +6642,7 @@
       "fix_pr_or_commit_url": null,
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Pittanympha/CSC4801_Team_Big_Fat_Fish/issues/41#issuecomment-7413253378",
       "already_credited": false
     },
     {
@@ -6674,7 +6674,7 @@
       "fix_pr_or_commit_url": null,
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Pittanympha/CSC4801_Team_Big_Fat_Fish/issues/40#issuecomment-7413254651",
       "already_credited": false
     },
     {
@@ -6706,7 +6706,7 @@
       "fix_pr_or_commit_url": null,
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Pittanympha/CSC4801_Team_Big_Fat_Fish/issues/39#issuecomment-7413257271",
       "already_credited": false
     },
     {
@@ -6738,7 +6738,7 @@
       "fix_pr_or_commit_url": "https://github.com/WilliamJokuS/CSC4801_Team_I_Died_of_a_HeartAttack/pull/36",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/WilliamJokuS/CSC4801_Team_I_Died_of_a_HeartAttack/issues/27#issuecomment-7413202867",
       "already_credited": false
     },
     {
@@ -6770,7 +6770,7 @@
       "fix_pr_or_commit_url": "https://github.com/WilliamJokuS/CSC4801_Team_I_Died_of_a_HeartAttack/pull/36",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/WilliamJokuS/CSC4801_Team_I_Died_of_a_HeartAttack/issues/31#issuecomment-7413246655",
       "already_credited": false
     },
     {
@@ -6802,7 +6802,7 @@
       "fix_pr_or_commit_url": "https://github.com/WilliamJokuS/CSC4801_Team_I_Died_of_a_HeartAttack/pull/36",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/WilliamJokuS/CSC4801_Team_I_Died_of_a_HeartAttack/issues/32#issuecomment-7413245532",
       "already_credited": false
     },
     {
@@ -6866,7 +6866,7 @@
       "fix_pr_or_commit_url": "https://github.com/Arvin-Chaser/CSC4801_TeamZzz/pull/56",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Arvin-Chaser/CSC4801_TeamZzz/issues/40#issuecomment-7413258483",
       "already_credited": false
     },
     {
@@ -6898,7 +6898,7 @@
       "fix_pr_or_commit_url": null,
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Pittanympha/CSC4801_Team_Big_Fat_Fish/issues/44#issuecomment-7413259627",
       "already_credited": false
     },
     {
@@ -6930,7 +6930,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/73",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/68#issuecomment-7413260740",
       "already_credited": false
     },
     {
@@ -6962,7 +6962,7 @@
       "fix_pr_or_commit_url": "https://github.com/Insomnique/CSC4801_Team_Honk_Honk/pull/114",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Insomnique/CSC4801_Team_Honk_Honk/issues/83#issuecomment-7413261886",
       "already_credited": false
     },
     {
@@ -6994,7 +6994,7 @@
       "fix_pr_or_commit_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/pull/66",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/issues/58#issuecomment-7413265033",
       "already_credited": false
     },
     {
@@ -7026,7 +7026,7 @@
       "fix_pr_or_commit_url": null,
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Pittanympha/CSC4801_Team_Big_Fat_Fish/issues/45#issuecomment-7413266161",
       "already_credited": false
     },
     {
@@ -7058,7 +7058,7 @@
       "fix_pr_or_commit_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/pull/84",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/issues/71#issuecomment-7413267607",
       "already_credited": false
     },
     {
@@ -7090,7 +7090,7 @@
       "fix_pr_or_commit_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/pull/89",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/issues/72#issuecomment-7413268900",
       "already_credited": false
     },
     {
@@ -7122,7 +7122,7 @@
       "fix_pr_or_commit_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/pull/66",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/issues/59#issuecomment-7413270008",
       "already_credited": false
     },
     {
@@ -7154,7 +7154,7 @@
       "fix_pr_or_commit_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/pull/66",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/issues/60#issuecomment-7413272678",
       "already_credited": false
     },
     {
@@ -7378,7 +7378,7 @@
       "fix_pr_or_commit_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/pull/66",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/issues/61#issuecomment-7413274012",
       "already_credited": false
     },
     {
@@ -7442,7 +7442,7 @@
       "fix_pr_or_commit_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/pull/74",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/issues/52#issuecomment-7413197552",
       "already_credited": false
     },
     {
@@ -7474,7 +7474,7 @@
       "fix_pr_or_commit_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/pull/74",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/issues/53#issuecomment-7413201472",
       "already_credited": false
     },
     {
@@ -7570,7 +7570,7 @@
       "fix_pr_or_commit_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/pull/84",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/issues/75#issuecomment-7413275119",
       "already_credited": false
     },
     {
@@ -7762,7 +7762,7 @@
       "fix_pr_or_commit_url": "https://github.com/Insomnique/CSC4801_Team_Honk_Honk/pull/86",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Insomnique/CSC4801_Team_Honk_Honk/issues/44#issuecomment-7413276339",
       "already_credited": false
     },
     {
@@ -7794,7 +7794,7 @@
       "fix_pr_or_commit_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/pull/66",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/issues/62#issuecomment-7413277485",
       "already_credited": false
     },
     {
@@ -7826,7 +7826,7 @@
       "fix_pr_or_commit_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/pull/66",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/issues/63#issuecomment-7413279003",
       "already_credited": false
     },
     {
@@ -7858,7 +7858,7 @@
       "fix_pr_or_commit_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/pull/66",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/issues/64#issuecomment-7413280547",
       "already_credited": false
     },
     {
@@ -7890,7 +7890,7 @@
       "fix_pr_or_commit_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/pull/66",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/issues/65#issuecomment-7413281757",
       "already_credited": false
     },
     {
@@ -7954,7 +7954,7 @@
       "fix_pr_or_commit_url": "https://github.com/Insomnique/CSC4801_Team_Honk_Honk/pull/105",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Insomnique/CSC4801_Team_Honk_Honk/issues/46#issuecomment-7413283053",
       "already_credited": false
     },
     {
@@ -7986,7 +7986,7 @@
       "fix_pr_or_commit_url": null,
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Pittanympha/CSC4801_Team_Big_Fat_Fish/issues/36#issuecomment-7413284183",
       "already_credited": false
     },
     {
@@ -8018,7 +8018,7 @@
       "fix_pr_or_commit_url": "https://github.com/Arvin-Chaser/CSC4801_TeamZzz/pull/56",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Arvin-Chaser/CSC4801_TeamZzz/issues/44#issuecomment-7413285345",
       "already_credited": false
     },
     {
@@ -8050,7 +8050,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/72",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/36#issuecomment-7413200078",
       "already_credited": false
     },
     {
@@ -8114,7 +8114,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/73",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/69#issuecomment-7413286678",
       "already_credited": false
     },
     {
@@ -8146,7 +8146,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/73",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/68#issuecomment-7413260740",
       "already_credited": false
     },
     {
@@ -8178,7 +8178,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/73",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/66#issuecomment-7413290087",
       "already_credited": false
     },
     {
@@ -8242,7 +8242,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/73",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/64#issuecomment-7413291301",
       "already_credited": false
     },
     {
@@ -8274,7 +8274,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/73",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/62#issuecomment-7413292483",
       "already_credited": false
     },
     {
@@ -8370,7 +8370,7 @@
       "fix_pr_or_commit_url": "https://github.com/Arvin-Chaser/CSC4801_TeamZzz/pull/56",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Arvin-Chaser/CSC4801_TeamZzz/issues/45#issuecomment-7413293743",
       "already_credited": false
     },
     {
@@ -8466,7 +8466,7 @@
       "fix_pr_or_commit_url": "https://github.com/Insomnique/CSC4801_Team_Honk_Honk/pull/110",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Insomnique/CSC4801_Team_Honk_Honk/issues/93#issuecomment-7413294988",
       "already_credited": false
     },
     {
@@ -8498,7 +8498,7 @@
       "fix_pr_or_commit_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/pull/66",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/issues/53#issuecomment-7413296160",
       "already_credited": false
     },
     {
@@ -8530,7 +8530,7 @@
       "fix_pr_or_commit_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/pull/70",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/issues/67#issuecomment-7413297682",
       "already_credited": false
     },
     {
@@ -8562,7 +8562,7 @@
       "fix_pr_or_commit_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/pull/66",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/issues/54#issuecomment-7413298980",
       "already_credited": false
     },
     {
@@ -8594,7 +8594,7 @@
       "fix_pr_or_commit_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/pull/70",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/issues/68#issuecomment-7413300468",
       "already_credited": false
     },
     {
@@ -8626,7 +8626,7 @@
       "fix_pr_or_commit_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/pull/70",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/issues/69#issuecomment-7413301700",
       "already_credited": false
     },
     {
@@ -8722,7 +8722,7 @@
       "fix_pr_or_commit_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/pull/66",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/issues/57#issuecomment-7413302887",
       "already_credited": false
     },
     {
@@ -8754,7 +8754,7 @@
       "fix_pr_or_commit_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/pull/66",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/issues/58#issuecomment-7413265033",
       "already_credited": false
     },
     {
@@ -8786,7 +8786,7 @@
       "fix_pr_or_commit_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/pull/66",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/issues/59#issuecomment-7413270008",
       "already_credited": false
     },
     {
@@ -8818,7 +8818,7 @@
       "fix_pr_or_commit_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/pull/66",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/issues/60#issuecomment-7413272678",
       "already_credited": false
     },
     {
@@ -8850,7 +8850,7 @@
       "fix_pr_or_commit_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/pull/66",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/issues/61#issuecomment-7413274012",
       "already_credited": false
     },
     {
@@ -8882,7 +8882,7 @@
       "fix_pr_or_commit_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/pull/66",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/issues/62#issuecomment-7413277485",
       "already_credited": false
     },
     {
@@ -8914,7 +8914,7 @@
       "fix_pr_or_commit_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/pull/66",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/issues/63#issuecomment-7413279003",
       "already_credited": false
     },
     {
@@ -8946,7 +8946,7 @@
       "fix_pr_or_commit_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/pull/66",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/issues/64#issuecomment-7413280547",
       "already_credited": false
     },
     {
@@ -8978,7 +8978,7 @@
       "fix_pr_or_commit_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/pull/66",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/issues/65#issuecomment-7413281757",
       "already_credited": false
     },
     {
@@ -9010,7 +9010,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/76",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/42#issuecomment-7413304221",
       "already_credited": false
     },
     {
@@ -9042,7 +9042,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/76",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/44#issuecomment-7413219072",
       "already_credited": false
     },
     {
@@ -9074,7 +9074,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/76",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/39#issuecomment-7413215403",
       "already_credited": false
     },
     {
@@ -9106,7 +9106,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/76",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/75#issuecomment-7413305322",
       "already_credited": false
     },
     {
@@ -9138,7 +9138,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/76",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/40#issuecomment-7413216561",
       "already_credited": false
     },
     {
@@ -9234,7 +9234,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/76",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/38#issuecomment-7413208237",
       "already_credited": false
     },
     {
@@ -9266,7 +9266,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/76",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/70#issuecomment-7413306796",
       "already_credited": false
     },
     {
@@ -9394,7 +9394,7 @@
       "fix_pr_or_commit_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/pull/70",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/issues/67#issuecomment-7413297682",
       "already_credited": false
     },
     {
@@ -9426,7 +9426,7 @@
       "fix_pr_or_commit_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/pull/70",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/issues/68#issuecomment-7413300468",
       "already_credited": false
     },
     {
@@ -9458,7 +9458,7 @@
       "fix_pr_or_commit_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/pull/70",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/LiWenkai19/CSC4801_Team_Pivot/issues/69#issuecomment-7413301700",
       "already_credited": false
     },
     {
@@ -9490,7 +9490,7 @@
       "fix_pr_or_commit_url": null,
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Pittanympha/CSC4801_Team_Big_Fat_Fish/issues/49#issuecomment-7413307984",
       "already_credited": false
     },
     {
@@ -9522,7 +9522,7 @@
       "fix_pr_or_commit_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/pull/78",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/issues/68#issuecomment-7413309165",
       "already_credited": false
     },
     {
@@ -9554,7 +9554,7 @@
       "fix_pr_or_commit_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/pull/78",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/issues/56#issuecomment-7413324897",
       "already_credited": false
     },
     {
@@ -9586,7 +9586,7 @@
       "fix_pr_or_commit_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/pull/78",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/issues/57#issuecomment-7413326074",
       "already_credited": false
     },
     {
@@ -9618,7 +9618,7 @@
       "fix_pr_or_commit_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/pull/78",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/issues/54#issuecomment-7413212388",
       "already_credited": false
     },
     {
@@ -9650,7 +9650,7 @@
       "fix_pr_or_commit_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/pull/78",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/issues/55#issuecomment-7413224346",
       "already_credited": false
     },
     {
@@ -9682,7 +9682,7 @@
       "fix_pr_or_commit_url": null,
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/WilliamJokuS/CSC4801_Team_I_Died_of_a_HeartAttack/issues/40#issuecomment-7413327381",
       "already_credited": false
     },
     {
@@ -9778,7 +9778,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/78",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/77#issuecomment-7413328759",
       "already_credited": false
     },
     {
@@ -9842,7 +9842,7 @@
       "fix_pr_or_commit_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/pull/79",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/issues/61#issuecomment-7413329837",
       "already_credited": false
     },
     {
@@ -9874,7 +9874,7 @@
       "fix_pr_or_commit_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/pull/79",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/issues/62#issuecomment-7413331147",
       "already_credited": false
     },
     {
@@ -9906,7 +9906,7 @@
       "fix_pr_or_commit_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/pull/79",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/issues/65#issuecomment-7413332726",
       "already_credited": false
     },
     {
@@ -9938,7 +9938,7 @@
       "fix_pr_or_commit_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/pull/79",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/issues/63#issuecomment-7413334173",
       "already_credited": false
     },
     {
@@ -10002,7 +10002,7 @@
       "fix_pr_or_commit_url": null,
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Pittanympha/CSC4801_Team_Big_Fat_Fish/issues/31#issuecomment-7413335400",
       "already_credited": false
     },
     {
@@ -10098,7 +10098,7 @@
       "fix_pr_or_commit_url": "https://github.com/Insomnique/CSC4801_Team_Honk_Honk/pull/95",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Insomnique/CSC4801_Team_Honk_Honk/issues/43#issuecomment-7413336678",
       "already_credited": false
     },
     {
@@ -10514,7 +10514,7 @@
       "fix_pr_or_commit_url": "https://github.com/Insomnique/CSC4801_Team_Honk_Honk/pull/102",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Insomnique/CSC4801_Team_Honk_Honk/issues/55#issuecomment-7413338046",
       "already_credited": false
     },
     {
@@ -10578,7 +10578,7 @@
       "fix_pr_or_commit_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/pull/84",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/issues/70#issuecomment-7413339509",
       "already_credited": false
     },
     {
@@ -10706,7 +10706,7 @@
       "fix_pr_or_commit_url": "https://github.com/Insomnique/CSC4801_Team_Honk_Honk/pull/104",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Insomnique/CSC4801_Team_Honk_Honk/issues/66#issuecomment-7413226026",
       "already_credited": false
     },
     {
@@ -10834,7 +10834,7 @@
       "fix_pr_or_commit_url": "https://github.com/Insomnique/CSC4801_Team_Honk_Honk/pull/110",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Insomnique/CSC4801_Team_Honk_Honk/issues/93#issuecomment-7413294988",
       "already_credited": false
     },
     {
@@ -10866,7 +10866,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/82",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/79#issuecomment-7413343072",
       "already_credited": false
     },
     {
@@ -10898,7 +10898,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/78",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/77#issuecomment-7413328759",
       "already_credited": false
     },
     {
@@ -10930,7 +10930,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/76",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/75#issuecomment-7413305322",
       "already_credited": false
     },
     {
@@ -10962,7 +10962,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/76",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/70#issuecomment-7413306796",
       "already_credited": false
     },
     {
@@ -10994,7 +10994,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/73",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/69#issuecomment-7413286678",
       "already_credited": false
     },
     {
@@ -11026,7 +11026,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/73",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/66#issuecomment-7413290087",
       "already_credited": false
     },
     {
@@ -11058,7 +11058,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/73",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/65#issuecomment-7413344232",
       "already_credited": false
     },
     {
@@ -11090,7 +11090,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/73",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/64#issuecomment-7413291301",
       "already_credited": false
     },
     {
@@ -11122,7 +11122,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/73",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/62#issuecomment-7413292483",
       "already_credited": false
     },
     {
@@ -11154,7 +11154,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/76",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/42#issuecomment-7413304221",
       "already_credited": false
     },
     {
@@ -11186,7 +11186,7 @@
       "fix_pr_or_commit_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/pull/84",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/issues/70#issuecomment-7413339509",
       "already_credited": false
     },
     {
@@ -11218,7 +11218,7 @@
       "fix_pr_or_commit_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/pull/79",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/issues/63#issuecomment-7413334173",
       "already_credited": false
     },
     {
@@ -11250,7 +11250,7 @@
       "fix_pr_or_commit_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/pull/79",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/issues/62#issuecomment-7413331147",
       "already_credited": false
     },
     {
@@ -11282,7 +11282,7 @@
       "fix_pr_or_commit_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/pull/79",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/issues/61#issuecomment-7413329837",
       "already_credited": false
     },
     {
@@ -11314,7 +11314,7 @@
       "fix_pr_or_commit_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/pull/78",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/issues/57#issuecomment-7413326074",
       "already_credited": false
     },
     {
@@ -11346,7 +11346,7 @@
       "fix_pr_or_commit_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/pull/78",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/issues/56#issuecomment-7413324897",
       "already_credited": false
     },
     {
@@ -11410,7 +11410,7 @@
       "fix_pr_or_commit_url": "https://github.com/Insomnique/CSC4801_Team_Honk_Honk/pull/106",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Insomnique/CSC4801_Team_Honk_Honk/issues/69#issuecomment-7413345466",
       "already_credited": false
     },
     {
@@ -11442,7 +11442,7 @@
       "fix_pr_or_commit_url": "https://github.com/Insomnique/CSC4801_Team_Honk_Honk/pull/102",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Insomnique/CSC4801_Team_Honk_Honk/issues/55#issuecomment-7413338046",
       "already_credited": false
     },
     {
@@ -11506,7 +11506,7 @@
       "fix_pr_or_commit_url": null,
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Pittanympha/CSC4801_Team_Big_Fat_Fish/issues/52#issuecomment-7413346891",
       "already_credited": false
     },
     {
@@ -11538,7 +11538,7 @@
       "fix_pr_or_commit_url": null,
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Pittanympha/CSC4801_Team_Big_Fat_Fish/issues/51#issuecomment-7413348136",
       "already_credited": false
     },
     {
@@ -11570,7 +11570,7 @@
       "fix_pr_or_commit_url": null,
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Pittanympha/CSC4801_Team_Big_Fat_Fish/issues/50#issuecomment-7413349269",
       "already_credited": false
     },
     {
@@ -11602,7 +11602,7 @@
       "fix_pr_or_commit_url": null,
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Pittanympha/CSC4801_Team_Big_Fat_Fish/issues/48#issuecomment-7413350725",
       "already_credited": false
     },
     {
@@ -11634,7 +11634,7 @@
       "fix_pr_or_commit_url": null,
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Pittanympha/CSC4801_Team_Big_Fat_Fish/issues/47#issuecomment-7413351837",
       "already_credited": false
     },
     {
@@ -11666,7 +11666,7 @@
       "fix_pr_or_commit_url": null,
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Pittanympha/CSC4801_Team_Big_Fat_Fish/issues/46#issuecomment-7413353112",
       "already_credited": false
     },
     {
@@ -11826,7 +11826,7 @@
       "fix_pr_or_commit_url": null,
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/WilliamJokuS/CSC4801_Team_I_Died_of_a_HeartAttack/issues/42#issuecomment-7413354334",
       "already_credited": false
     },
     {
@@ -11890,7 +11890,7 @@
       "fix_pr_or_commit_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/pull/89",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/issues/64#issuecomment-7413355739",
       "already_credited": false
     },
     {
@@ -11922,7 +11922,7 @@
       "fix_pr_or_commit_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/pull/89",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/issues/72#issuecomment-7413268900",
       "already_credited": false
     },
     {
@@ -11986,7 +11986,7 @@
       "fix_pr_or_commit_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/pull/89",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/issues/83#issuecomment-7413356839",
       "already_credited": false
     },
     {
@@ -12018,7 +12018,7 @@
       "fix_pr_or_commit_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/pull/89",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/issues/86#issuecomment-7413358052",
       "already_credited": false
     },
     {
@@ -12082,7 +12082,7 @@
       "fix_pr_or_commit_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/pull/89",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/issues/85#issuecomment-7413359293",
       "already_credited": false
     },
     {
@@ -12114,7 +12114,7 @@
       "fix_pr_or_commit_url": null,
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/WilliamJokuS/CSC4801_Team_I_Died_of_a_HeartAttack/issues/37#issuecomment-7413360549",
       "already_credited": false
     },
     {
@@ -12146,7 +12146,7 @@
       "fix_pr_or_commit_url": null,
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/WilliamJokuS/CSC4801_Team_I_Died_of_a_HeartAttack/issues/38#issuecomment-7413361955",
       "already_credited": false
     },
     {
@@ -12274,7 +12274,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/89",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/45#issuecomment-7413363098",
       "already_credited": false
     },
     {
@@ -12306,7 +12306,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/89",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/46#issuecomment-7413367106",
       "already_credited": false
     },
     {
@@ -12338,7 +12338,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/89",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/41#issuecomment-7413217949",
       "already_credited": false
     },
     {
@@ -12370,7 +12370,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/89",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/48#issuecomment-7413368419",
       "already_credited": false
     },
     {
@@ -12402,7 +12402,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/89",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/50#issuecomment-7413227155",
       "already_credited": false
     },
     {
@@ -12434,7 +12434,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/89",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/51#issuecomment-7413369699",
       "already_credited": false
     },
     {
@@ -12466,7 +12466,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/89",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/53#issuecomment-7413370822",
       "already_credited": false
     },
     {
@@ -12498,7 +12498,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/89",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/52#issuecomment-7413372191",
       "already_credited": false
     },
     {
@@ -12530,7 +12530,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/89",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/54#issuecomment-7413373748",
       "already_credited": false
     },
     {
@@ -12562,7 +12562,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/89",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/61#issuecomment-7413375150",
       "already_credited": false
     },
     {
@@ -12594,7 +12594,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/89",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/88#issuecomment-7413376354",
       "already_credited": false
     },
     {
@@ -12626,7 +12626,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/89",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/59#issuecomment-7413377544",
       "already_credited": false
     },
     {
@@ -12658,7 +12658,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/89",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/58#issuecomment-7413378859",
       "already_credited": false
     },
     {
@@ -12690,7 +12690,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/89",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/87#issuecomment-7413380629",
       "already_credited": false
     },
     {
@@ -12722,7 +12722,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/89",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/60#issuecomment-7413383629",
       "already_credited": false
     },
     {
@@ -12754,7 +12754,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/89",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/56#issuecomment-7413385040",
       "already_credited": false
     },
     {
@@ -12786,7 +12786,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/89",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/57#issuecomment-7413386268",
       "already_credited": false
     },
     {
@@ -12818,7 +12818,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/89",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/86#issuecomment-7413387394",
       "already_credited": false
     },
     {
@@ -12850,7 +12850,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/89",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/63#issuecomment-7413388540",
       "already_credited": false
     },
     {
@@ -12882,7 +12882,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/89",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/83#issuecomment-7413389762",
       "already_credited": false
     },
     {
@@ -12914,7 +12914,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/89",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/55#issuecomment-7413391239",
       "already_credited": false
     },
     {
@@ -12946,7 +12946,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/89",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/80#issuecomment-7413392416",
       "already_credited": false
     },
     {
@@ -12978,7 +12978,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/89",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/67#issuecomment-7413393815",
       "already_credited": false
     },
     {
@@ -13010,7 +13010,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/89",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/85#issuecomment-7413395064",
       "already_credited": false
     },
     {
@@ -13042,7 +13042,7 @@
       "fix_pr_or_commit_url": "https://github.com/Insomnique/CSC4801_Team_Honk_Honk/pull/112",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Insomnique/CSC4801_Team_Honk_Honk/issues/82#issuecomment-7413396342",
       "already_credited": false
     },
     {
@@ -13266,7 +13266,7 @@
       "fix_pr_or_commit_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/pull/89",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/issues/64#issuecomment-7413355739",
       "already_credited": false
     },
     {
@@ -13458,7 +13458,7 @@
       "fix_pr_or_commit_url": "https://github.com/Insomnique/CSC4801_Team_Honk_Honk/pull/113",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Insomnique/CSC4801_Team_Honk_Honk/issues/62#issuecomment-7413209423",
       "already_credited": false
     },
     {
@@ -13522,7 +13522,7 @@
       "fix_pr_or_commit_url": "https://github.com/KevinSutario/CSC4801_Project/pull/68",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/KevinSutario/CSC4801_Project/issues/61#issuecomment-7413400248",
       "already_credited": false,
       "prior_hold_reason": "FP-CAN-2 supplies the observed output contract. The report proposes a trace callback or concurrent load without documenting the actual unmodified-container synchronization and replay. The defender regression corroborates the defect, while the reporter has not supplied the concrete replay warned about in PR #67."
     },
@@ -13555,7 +13555,7 @@
       "fix_pr_or_commit_url": "https://github.com/KevinSutario/CSC4801_Project/pull/68",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/KevinSutario/CSC4801_Project/issues/62#issuecomment-7413401352",
       "already_credited": false,
       "prior_hold_reason": "The filing set_status contract rejects redundant status changes. The report says to submit concurrently or pause a write without providing the barrier or exact method used on its Docker run. The defender regression corroborates the defect, while the reporter has not supplied that missing concurrency evidence."
     },
@@ -13621,7 +13621,7 @@
       "fix_pr_or_commit_url": "https://github.com/Insomnique/CSC4801_Team_Honk_Honk/pull/87",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Insomnique/CSC4801_Team_Honk_Honk/issues/46#issuecomment-7413283053",
       "already_credited": false,
       "prior_hold_reason": "Over 25 hours untriaged and Docker evidence is complete. FP-SCHED-1 requires exact slot timestamps with a documented timezone and FP-SCHED-2 requires booking visibility. The booking is visible on its start date, and its 30-minute UTC interval implies midnight rollover. Establish an actual wrong or inaccessible booking datetime, or a filing-time requirement for a second-day rendering or explicit end date, to settle scope."
     },
@@ -13783,7 +13783,7 @@
       "fix_pr_or_commit_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/pull/51",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/issues/45#issuecomment-7413402482",
       "already_credited": false,
       "prior_hold_reason": "FP-AUTH-1 and the registration API contract cover the reproduced registration failure. The original issue and tagged retest omit the actual host OS version and Docker Engine version. The timed fix and confirmation do not waive those fields."
     },
@@ -13816,7 +13816,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/89",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/88#issuecomment-7413376354",
       "already_credited": false
     },
     {
@@ -13848,7 +13848,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/89",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/87#issuecomment-7413380629",
       "already_credited": false
     },
     {
@@ -13880,7 +13880,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/89",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/86#issuecomment-7413387394",
       "already_credited": false
     },
     {
@@ -13912,7 +13912,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/89",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/85#issuecomment-7413395064",
       "already_credited": false
     },
     {
@@ -13944,7 +13944,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/89",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/83#issuecomment-7413389762",
       "already_credited": false
     },
     {
@@ -13976,7 +13976,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/89",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/80#issuecomment-7413392416",
       "already_credited": false
     },
     {
@@ -14008,7 +14008,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/89",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/67#issuecomment-7413393815",
       "already_credited": false
     },
     {
@@ -14040,7 +14040,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/89",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/63#issuecomment-7413388540",
       "already_credited": false
     },
     {
@@ -14072,7 +14072,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/89",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/61#issuecomment-7413375150",
       "already_credited": false
     },
     {
@@ -14104,7 +14104,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/89",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/60#issuecomment-7413383629",
       "already_credited": false
     },
     {
@@ -14136,7 +14136,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/89",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/59#issuecomment-7413377544",
       "already_credited": false
     },
     {
@@ -14168,7 +14168,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/89",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/58#issuecomment-7413378859",
       "already_credited": false
     },
     {
@@ -14200,7 +14200,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/89",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/57#issuecomment-7413386268",
       "already_credited": false
     },
     {
@@ -14232,7 +14232,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/89",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/56#issuecomment-7413385040",
       "already_credited": false
     },
     {
@@ -14264,7 +14264,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/89",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/55#issuecomment-7413391239",
       "already_credited": false
     },
     {
@@ -14296,7 +14296,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/89",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/54#issuecomment-7413373748",
       "already_credited": false
     },
     {
@@ -14328,7 +14328,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/89",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/53#issuecomment-7413370822",
       "already_credited": false
     },
     {
@@ -14360,7 +14360,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/89",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/52#issuecomment-7413372191",
       "already_credited": false
     },
     {
@@ -14392,7 +14392,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/89",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/51#issuecomment-7413369699",
       "already_credited": false
     },
     {
@@ -14424,7 +14424,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/89",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/48#issuecomment-7413368419",
       "already_credited": false
     },
     {
@@ -14456,7 +14456,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/89",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/46#issuecomment-7413367106",
       "already_credited": false
     },
     {
@@ -14488,7 +14488,7 @@
       "fix_pr_or_commit_url": "https://github.com/BaichengDanny/CSC4801/pull/89",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/BaichengDanny/CSC4801/issues/45#issuecomment-7413363098",
       "already_credited": false
     },
     {
@@ -14584,7 +14584,7 @@
       "fix_pr_or_commit_url": "https://github.com/Insomnique/CSC4801_Team_Honk_Honk/pull/114",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Insomnique/CSC4801_Team_Honk_Honk/issues/83#issuecomment-7413261886",
       "already_credited": false
     },
     {
@@ -14616,7 +14616,7 @@
       "fix_pr_or_commit_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/pull/89",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/issues/86#issuecomment-7413358052",
       "already_credited": false
     },
     {
@@ -14648,7 +14648,7 @@
       "fix_pr_or_commit_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/pull/89",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/issues/85#issuecomment-7413359293",
       "already_credited": false
     },
     {
@@ -14680,7 +14680,7 @@
       "fix_pr_or_commit_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/pull/89",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/XiangCheng66/CSC4801_Team_superball/issues/83#issuecomment-7413356839",
       "already_credited": false
     },
     {
@@ -14744,7 +14744,7 @@
       "fix_pr_or_commit_url": "https://github.com/Insomnique/CSC4801_Team_Honk_Honk/pull/112",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Insomnique/CSC4801_Team_Honk_Honk/issues/82#issuecomment-7413396342",
       "already_credited": false
     },
     {
@@ -14808,7 +14808,7 @@
       "fix_pr_or_commit_url": null,
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Pittanympha/CSC4801_Team_Big_Fat_Fish/issues/57#issuecomment-7413404125",
       "already_credited": false
     },
     {
@@ -14840,7 +14840,7 @@
       "fix_pr_or_commit_url": null,
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Pittanympha/CSC4801_Team_Big_Fat_Fish/issues/56#issuecomment-7413405468",
       "already_credited": false
     },
     {
@@ -14872,7 +14872,7 @@
       "fix_pr_or_commit_url": null,
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Pittanympha/CSC4801_Team_Big_Fat_Fish/issues/55#issuecomment-7413406729",
       "already_credited": false
     },
     {
@@ -15000,7 +15000,7 @@
       "fix_pr_or_commit_url": "https://github.com/Arvin-Chaser/CSC4801_TeamZzz/pull/56",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Arvin-Chaser/CSC4801_TeamZzz/issues/34#issuecomment-7413210972",
       "already_credited": false
     },
     {
@@ -15064,7 +15064,7 @@
       "fix_pr_or_commit_url": "https://github.com/Arvin-Chaser/CSC4801_TeamZzz/pull/56",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Arvin-Chaser/CSC4801_TeamZzz/issues/42#issuecomment-7413408126",
       "already_credited": false
     },
     {
@@ -15096,7 +15096,7 @@
       "fix_pr_or_commit_url": "https://github.com/Arvin-Chaser/CSC4801_TeamZzz/pull/56",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Arvin-Chaser/CSC4801_TeamZzz/issues/43#issuecomment-7413409172",
       "already_credited": false
     },
     {
@@ -15128,7 +15128,7 @@
       "fix_pr_or_commit_url": "https://github.com/Arvin-Chaser/CSC4801_TeamZzz/pull/56",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Arvin-Chaser/CSC4801_TeamZzz/issues/44#issuecomment-7413285345",
       "already_credited": false
     },
     {
@@ -15160,7 +15160,7 @@
       "fix_pr_or_commit_url": "https://github.com/Arvin-Chaser/CSC4801_TeamZzz/pull/56",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Arvin-Chaser/CSC4801_TeamZzz/issues/45#issuecomment-7413293743",
       "already_credited": false
     },
     {
@@ -15192,7 +15192,7 @@
       "fix_pr_or_commit_url": "https://github.com/Arvin-Chaser/CSC4801_TeamZzz/pull/56",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Arvin-Chaser/CSC4801_TeamZzz/issues/50#issuecomment-7413410283",
       "already_credited": false
     },
     {
@@ -15224,7 +15224,7 @@
       "fix_pr_or_commit_url": "https://github.com/Arvin-Chaser/CSC4801_TeamZzz/pull/56",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Arvin-Chaser/CSC4801_TeamZzz/issues/51#issuecomment-7413411519",
       "already_credited": false
     },
     {
@@ -15256,7 +15256,7 @@
       "fix_pr_or_commit_url": "https://github.com/Arvin-Chaser/CSC4801_TeamZzz/pull/56",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Arvin-Chaser/CSC4801_TeamZzz/issues/52#issuecomment-7413412690",
       "already_credited": false
     },
     {
@@ -15288,7 +15288,7 @@
       "fix_pr_or_commit_url": "https://github.com/Arvin-Chaser/CSC4801_TeamZzz/pull/56",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Arvin-Chaser/CSC4801_TeamZzz/issues/55#issuecomment-7413413899",
       "already_credited": false
     },
     {
@@ -15416,7 +15416,7 @@
       "fix_pr_or_commit_url": "https://github.com/Insomnique/CSC4801_Team_Honk_Honk/pull/115",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Insomnique/CSC4801_Team_Honk_Honk/issues/76#issuecomment-7413417254",
       "already_credited": false
     },
     {
@@ -15448,7 +15448,7 @@
       "fix_pr_or_commit_url": "https://github.com/Insomnique/CSC4801_Team_Honk_Honk/pull/116",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Insomnique/CSC4801_Team_Honk_Honk/issues/79#issuecomment-7413418505",
       "already_credited": false
     },
     {
@@ -15480,7 +15480,7 @@
       "fix_pr_or_commit_url": "https://github.com/Arvin-Chaser/CSC4801_TeamZzz/pull/57",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Arvin-Chaser/CSC4801_TeamZzz/issues/35#issuecomment-7413419694",
       "already_credited": false
     },
     {
@@ -15512,7 +15512,7 @@
       "fix_pr_or_commit_url": "https://github.com/Arvin-Chaser/CSC4801_TeamZzz/pull/57",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Arvin-Chaser/CSC4801_TeamZzz/issues/36#issuecomment-7413421029",
       "already_credited": false
     },
     {
@@ -15544,7 +15544,7 @@
       "fix_pr_or_commit_url": "https://github.com/Arvin-Chaser/CSC4801_TeamZzz/pull/57",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Arvin-Chaser/CSC4801_TeamZzz/issues/37#issuecomment-7413422107",
       "already_credited": false
     },
     {
@@ -15576,7 +15576,7 @@
       "fix_pr_or_commit_url": "https://github.com/Arvin-Chaser/CSC4801_TeamZzz/pull/57",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Arvin-Chaser/CSC4801_TeamZzz/issues/38#issuecomment-7413423333",
       "already_credited": false
     },
     {
@@ -15640,7 +15640,7 @@
       "fix_pr_or_commit_url": "https://github.com/Arvin-Chaser/CSC4801_TeamZzz/pull/57",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Arvin-Chaser/CSC4801_TeamZzz/issues/39#issuecomment-7413424507",
       "already_credited": false
     },
     {
@@ -15672,7 +15672,7 @@
       "fix_pr_or_commit_url": "https://github.com/Arvin-Chaser/CSC4801_TeamZzz/pull/57",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Arvin-Chaser/CSC4801_TeamZzz/issues/41#issuecomment-7413425815",
       "already_credited": false
     },
     {
@@ -15704,7 +15704,7 @@
       "fix_pr_or_commit_url": "https://github.com/Arvin-Chaser/CSC4801_TeamZzz/pull/57",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Arvin-Chaser/CSC4801_TeamZzz/issues/46#issuecomment-7413427048",
       "already_credited": false
     },
     {
@@ -15736,7 +15736,7 @@
       "fix_pr_or_commit_url": "https://github.com/Arvin-Chaser/CSC4801_TeamZzz/pull/57",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Arvin-Chaser/CSC4801_TeamZzz/issues/47#issuecomment-7413428587",
       "already_credited": false
     },
     {
@@ -15768,7 +15768,7 @@
       "fix_pr_or_commit_url": "https://github.com/Arvin-Chaser/CSC4801_TeamZzz/pull/57",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Arvin-Chaser/CSC4801_TeamZzz/issues/48#issuecomment-7413430180",
       "already_credited": false
     },
     {
@@ -15800,7 +15800,7 @@
       "fix_pr_or_commit_url": "https://github.com/Arvin-Chaser/CSC4801_TeamZzz/pull/57",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Arvin-Chaser/CSC4801_TeamZzz/issues/53#issuecomment-7413431545",
       "already_credited": false
     },
     {
@@ -15832,7 +15832,7 @@
       "fix_pr_or_commit_url": "https://github.com/Arvin-Chaser/CSC4801_TeamZzz/pull/57",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Arvin-Chaser/CSC4801_TeamZzz/issues/54#issuecomment-7413432752",
       "already_credited": false
     },
     {
@@ -15896,7 +15896,7 @@
       "fix_pr_or_commit_url": "https://github.com/XinyuYuan111/CSC4801_Team_XYZ/pull/28",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/XinyuYuan111/CSC4801_Team_XYZ/issues/17#issuecomment-7413434038",
       "already_credited": false
     },
     {
@@ -15928,7 +15928,7 @@
       "fix_pr_or_commit_url": "https://github.com/Arvin-Chaser/CSC4801_TeamZzz/pull/57",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
-      "ta_reply_url": null,
+      "ta_reply_url": "https://github.com/Arvin-Chaser/CSC4801_TeamZzz/issues/46#issuecomment-7413427048",
       "already_credited": false
     }
   ],
