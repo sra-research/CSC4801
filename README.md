@@ -86,7 +86,15 @@ the ranks occupied by the other tied teams.
 
 For a disputed report, record the course requirement or the filing-commit team specification, the expected output, and the observed result. Evaluate the Finding and Repair independently. A Hold or duplicate earns zero. A final invalid report or incorrect repair claim incurs a 0.5 deduction once. A scope correction removes only the award and its success count. Date any later final ruling separately from the cutoff evidence.
 
+For the December 2026 closeout, original audit reports and linked repair PRs
+with regression evidence merged to main were due Dec 4 at 20:00 Beijing time.
+The instructor ruled that repairs submitted as direct commits earn zero.
+Eligible confirmations and TA-tagged score requests were collected through
+Dec 5 at 20:00 Beijing time.
+
 ### Recorded snapshots
+
+- [Dec 5, 2026 final audit ledger](audits/2026-12-05.md) — PR #11 baseline and final confirmations and score requests through Dec 5 at 20:00 Beijing time. Finding filings and complete repairs closed Dec 4 at 20:00. [Machine-readable data](audits/2026-12-05.json).
 
 - [Dec 4, 2026 audit ledger](audits/2026-12-04.md) — PR #8 baseline, reviewed Dec 3 20:00–Dec 4 20:00 Beijing requests, and newly eligible prior holds. Includes separate attack/repair decisions, fix-evidence review, and duplicate-root reconciliation. [Machine-readable data](audits/2026-12-04.json).
 
