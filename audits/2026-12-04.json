@@ -1,5 +1,5 @@
 {
-  "snapshot_beijing": "2026-12-04 20:00:00",
+  "snapshot_beijing": "2026-12-04T20:00:00+08:00",
   "request_window": "(2026-12-03 20:00:00, 2026-12-04 20:00:00] Asia/Shanghai",
   "request_window_utc": {
     "start_exclusive": "2026-12-03T12:00:00Z",
@@ -135,12 +135,12 @@
       "team": "I Died of a Heart Attack",
       "rank": 6,
       "baseline_points": 36.0,
-      "added_points": 24.0,
-      "total_points": 60,
+      "added_points": 46.0,
+      "total_points": 82,
       "attacks": 19,
-      "defenses": 11,
+      "defenses": 22,
       "new_attacks": 9,
-      "new_defenses": 3
+      "new_defenses": 14
     },
     {
       "team": "Recruiter Finder",
@@ -3906,20 +3906,29 @@
       "request_type": "Repair",
       "beneficiary": "I Died of a Heart Attack",
       "classification": "Functional",
-      "decision": "Hold",
-      "incremental_points": 0,
+      "decision": "Confirmed",
+      "incremental_points": 2,
       "first_request_url": "https://github.com/WilliamJokuS/CSC4801_Team_I_Died_of_a_HeartAttack/issues/19#issuecomment-7369578985",
       "first_request_time_beijing": "2026-12-03 14:12:34",
       "first_request_created_utc": "2026-12-03T06:12:34Z",
-      "eligibility_release_time_beijing": null,
-      "evidence_summary": "Corrected applicant refresh merges current score data and sorts with backend-equivalent score/name/ID comparator; two-applicant DOM regression addresses the prior Hold. #23 is the same incomplete refresh root, not a second repair. No associated repair PR was found for the claimed main commit; PEER_REVIEW §4 requires the normal linked-PR review process. Placeholder main hashes in several replies further weaken claim provenance, although actual ancestry was retrieved.",
-      "hold_reason": "Corrected applicant refresh merges current score data and sorts with backend-equivalent score/name/ID comparator; two-applicant DOM regression addresses the prior Hold. #23 is the same incomplete refresh root, not a second repair. No associated repair PR was found for the claimed main commit; PEER_REVIEW §4 requires the normal linked-PR review process. Placeholder main hashes in several replies further weaken claim provenance, although actual ancestry was retrieved.",
+      "eligibility_release_time_beijing": "2026-12-05T17:29:58+08:00",
+      "evidence_summary": "Corrected applicant refresh merges current score data and sorts with backend-equivalent score/name/ID comparator; two-applicant DOM regression addresses the prior Hold. #23 is the same incomplete refresh root, not a second repair. Dec 5 staff review accepted the verified main commit and committed regression evidence supplied by the team.",
+      "hold_reason": null,
       "fix_pr_or_commit_url": "https://github.com/WilliamJokuS/CSC4801_Team_I_Died_of_a_HeartAttack/commit/a09f3664da7257cc4c8b8b7f74794cf226b78661",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
       "ta_reply_url": null,
       "already_credited": false,
-      "prior_hold_reason": "The submitted main fix refreshes the values but maps the previous row order. Confirmed follow-up #23 shows the same post-status refresh displaying 0% above 100%, contrary to FP-EMP-3 and FP-MATCH-1. The #19 regression checks one applicant and cannot establish correct ranking. Require a corrected main commit and two-applicant ordering coverage before awarding. No previously credited #19 Repair to withdraw. Any incorrect-claim deduction requires final adjudication."
+      "prior_hold_reason": "The submitted main fix refreshes the values but maps the previous row order. Confirmed follow-up #23 shows the same post-status refresh displaying 0% above 100%, contrary to FP-EMP-3 and FP-MATCH-1. The #19 regression checks one applicant and cannot establish correct ranking. Require a corrected main commit and two-applicant ordering coverage before awarding. No previously credited #19 Repair to withdraw. Any incorrect-claim deduction requires final adjudication.",
+      "prior_cutoff_decision": "Hold",
+      "prior_cutoff_hold_reason": "Corrected applicant refresh merges current score data and sorts with backend-equivalent score/name/ID comparator; two-applicant DOM regression addresses the prior Hold. #23 is the same incomplete refresh root, not a second repair. No associated repair PR was found for the claimed main commit; PEER_REVIEW §4 requires the normal linked-PR review process. Placeholder main hashes in several replies further weaken claim provenance, although actual ancestry was retrieved.",
+      "regression_evidence": [
+        "https://github.com/WilliamJokuS/CSC4801_Team_I_Died_of_a_HeartAttack/blob/a09f3664da7257cc4c8b8b7f74794cf226b78661/testing/src/regression/applicant-order-on-status-refresh.test.tsx"
+      ],
+      "supporting_fix_commits": [],
+      "same_root_follow_up_issues": [
+        "https://github.com/WilliamJokuS/CSC4801_Team_I_Died_of_a_HeartAttack/issues/23"
+      ]
     },
     {
       "request_id": 7384116933,
@@ -7591,19 +7600,26 @@
       "request_type": "Repair",
       "beneficiary": "I Died of a Heart Attack",
       "classification": "Functional",
-      "decision": "Hold",
-      "incremental_points": 0,
+      "decision": "Confirmed",
+      "incremental_points": 2,
       "first_request_url": "https://github.com/WilliamJokuS/CSC4801_Team_I_Died_of_a_HeartAttack/issues/34#issuecomment-7402913852",
       "first_request_time_beijing": "2026-12-04 13:57:16",
       "first_request_created_utc": "2026-12-04T05:57:16Z",
-      "eligibility_release_time_beijing": null,
-      "evidence_summary": "Candidate recommendation grid adds min-width0 and title truncation so required score/actions remain reachable; dedicated rendered/component regression and reported Docker browser evidence. No associated repair PR was found for the claimed main commit; PEER_REVIEW §4 requires the normal linked-PR review process. Placeholder main hashes in several replies further weaken claim provenance, although actual ancestry was retrieved.",
-      "hold_reason": "Candidate recommendation grid adds min-width0 and title truncation so required score/actions remain reachable; dedicated rendered/component regression and reported Docker browser evidence. No associated repair PR was found for the claimed main commit; PEER_REVIEW §4 requires the normal linked-PR review process. Placeholder main hashes in several replies further weaken claim provenance, although actual ancestry was retrieved.",
-      "fix_pr_or_commit_url": null,
+      "eligibility_release_time_beijing": "2026-12-05T17:29:58+08:00",
+      "evidence_summary": "Candidate recommendation grid adds min-width0 and title truncation so required score/actions remain reachable; dedicated rendered/component regression and reported Docker browser evidence. Dec 5 staff review accepted the verified main commit and committed regression evidence supplied by the team.",
+      "hold_reason": null,
+      "fix_pr_or_commit_url": "https://github.com/WilliamJokuS/CSC4801_Team_I_Died_of_a_HeartAttack/commit/063bb7fb2b857b2b98f6a3a0e65c4f3c4130551c",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
       "ta_reply_url": null,
-      "already_credited": false
+      "already_credited": false,
+      "prior_cutoff_decision": "Hold",
+      "prior_cutoff_hold_reason": "Candidate recommendation grid adds min-width0 and title truncation so required score/actions remain reachable; dedicated rendered/component regression and reported Docker browser evidence. No associated repair PR was found for the claimed main commit; PEER_REVIEW §4 requires the normal linked-PR review process. Placeholder main hashes in several replies further weaken claim provenance, although actual ancestry was retrieved.",
+      "regression_evidence": [
+        "https://github.com/WilliamJokuS/CSC4801_Team_I_Died_of_a_HeartAttack/blob/063bb7fb2b857b2b98f6a3a0e65c4f3c4130551c/testing/src/regression/issue-34-long-title-dashboard-overflow.test.tsx"
+      ],
+      "supporting_fix_commits": [],
+      "same_root_follow_up_issues": []
     },
     {
       "request_id": 7402922231,
@@ -7623,19 +7639,26 @@
       "request_type": "Repair",
       "beneficiary": "I Died of a Heart Attack",
       "classification": "Functional",
-      "decision": "Hold",
-      "incremental_points": 0,
+      "decision": "Confirmed",
+      "incremental_points": 2,
       "first_request_url": "https://github.com/WilliamJokuS/CSC4801_Team_I_Died_of_a_HeartAttack/issues/33#issuecomment-7402922231",
       "first_request_time_beijing": "2026-12-04 13:57:43",
       "first_request_created_utc": "2026-12-04T05:57:43Z",
-      "eligibility_release_time_beijing": null,
-      "evidence_summary": "Availability overlap-conflict path now fetches authoritative slot list; later #38 removes stale locally-created-row reinsertion. The reported stale list is a real FP-SCHED workflow problem. No associated repair PR was found for the claimed main commit; PEER_REVIEW §4 requires the normal linked-PR review process. Placeholder main hashes in several replies further weaken claim provenance, although actual ancestry was retrieved.",
-      "hold_reason": "Availability overlap-conflict path now fetches authoritative slot list; later #38 removes stale locally-created-row reinsertion. The reported stale list is a real FP-SCHED workflow problem. No associated repair PR was found for the claimed main commit; PEER_REVIEW §4 requires the normal linked-PR review process. Placeholder main hashes in several replies further weaken claim provenance, although actual ancestry was retrieved.",
-      "fix_pr_or_commit_url": null,
+      "eligibility_release_time_beijing": "2026-12-05T17:29:58+08:00",
+      "evidence_summary": "Availability overlap-conflict path now fetches authoritative slot list; later #38 removes stale locally-created-row reinsertion. The reported stale list is a real FP-SCHED workflow problem. Dec 5 staff review accepted the verified main commit and committed regression evidence supplied by the team.",
+      "hold_reason": null,
+      "fix_pr_or_commit_url": "https://github.com/WilliamJokuS/CSC4801_Team_I_Died_of_a_HeartAttack/commit/063bb7fb2b857b2b98f6a3a0e65c4f3c4130551c",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
       "ta_reply_url": null,
-      "already_credited": false
+      "already_credited": false,
+      "prior_cutoff_decision": "Hold",
+      "prior_cutoff_hold_reason": "Availability overlap-conflict path now fetches authoritative slot list; later #38 removes stale locally-created-row reinsertion. The reported stale list is a real FP-SCHED workflow problem. No associated repair PR was found for the claimed main commit; PEER_REVIEW §4 requires the normal linked-PR review process. Placeholder main hashes in several replies further weaken claim provenance, although actual ancestry was retrieved.",
+      "regression_evidence": [
+        "https://github.com/WilliamJokuS/CSC4801_Team_I_Died_of_a_HeartAttack/blob/063bb7fb2b857b2b98f6a3a0e65c4f3c4130551c/testing/src/regression/issue-33-availability-overlap-refresh.test.tsx"
+      ],
+      "supporting_fix_commits": [],
+      "same_root_follow_up_issues": []
     },
     {
       "request_id": 7402934287,
@@ -7655,19 +7678,26 @@
       "request_type": "Repair",
       "beneficiary": "I Died of a Heart Attack",
       "classification": "Functional",
-      "decision": "Hold",
-      "incremental_points": 0,
+      "decision": "Confirmed",
+      "incremental_points": 2,
       "first_request_url": "https://github.com/WilliamJokuS/CSC4801_Team_I_Died_of_a_HeartAttack/issues/30#issuecomment-7402934287",
       "first_request_time_beijing": "2026-12-04 13:58:23",
       "first_request_created_utc": "2026-12-04T05:58:23Z",
-      "eligibility_release_time_beijing": null,
-      "evidence_summary": "Shared SkillsField ignores Enter/comma handlers during native IME composition; committed component event regression. No associated repair PR was found for the claimed main commit; PEER_REVIEW §4 requires the normal linked-PR review process. Placeholder main hashes in several replies further weaken claim provenance, although actual ancestry was retrieved.",
-      "hold_reason": "Shared SkillsField ignores Enter/comma handlers during native IME composition; committed component event regression. No associated repair PR was found for the claimed main commit; PEER_REVIEW §4 requires the normal linked-PR review process. Placeholder main hashes in several replies further weaken claim provenance, although actual ancestry was retrieved.",
-      "fix_pr_or_commit_url": null,
+      "eligibility_release_time_beijing": "2026-12-05T17:29:58+08:00",
+      "evidence_summary": "Shared SkillsField ignores Enter/comma handlers during native IME composition; committed component event regression. Dec 5 staff review accepted the verified main commit and committed regression evidence supplied by the team.",
+      "hold_reason": null,
+      "fix_pr_or_commit_url": "https://github.com/WilliamJokuS/CSC4801_Team_I_Died_of_a_HeartAttack/commit/063bb7fb2b857b2b98f6a3a0e65c4f3c4130551c",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
       "ta_reply_url": null,
-      "already_credited": false
+      "already_credited": false,
+      "prior_cutoff_decision": "Hold",
+      "prior_cutoff_hold_reason": "Shared SkillsField ignores Enter/comma handlers during native IME composition; committed component event regression. No associated repair PR was found for the claimed main commit; PEER_REVIEW §4 requires the normal linked-PR review process. Placeholder main hashes in several replies further weaken claim provenance, although actual ancestry was retrieved.",
+      "regression_evidence": [
+        "https://github.com/WilliamJokuS/CSC4801_Team_I_Died_of_a_HeartAttack/blob/063bb7fb2b857b2b98f6a3a0e65c4f3c4130551c/testing/src/regression/issue-30-ime-composition-skills.test.tsx"
+      ],
+      "supporting_fix_commits": [],
+      "same_root_follow_up_issues": []
     },
     {
       "request_id": 7402943739,
@@ -7687,19 +7717,26 @@
       "request_type": "Repair",
       "beneficiary": "I Died of a Heart Attack",
       "classification": "Functional",
-      "decision": "Hold",
-      "incremental_points": 0,
+      "decision": "Confirmed",
+      "incremental_points": 2,
       "first_request_url": "https://github.com/WilliamJokuS/CSC4801_Team_I_Died_of_a_HeartAttack/issues/29#issuecomment-7402943739",
       "first_request_time_beijing": "2026-12-04 13:58:54",
       "first_request_created_utc": "2026-12-04T05:58:54Z",
-      "eligibility_release_time_beijing": null,
-      "evidence_summary": "Availability start/offset inputs are disabled during creation so accepted newer edits cannot be discarded by completion. Committed pending-request regression. No associated repair PR was found for the claimed main commit; PEER_REVIEW §4 requires the normal linked-PR review process. Placeholder main hashes in several replies further weaken claim provenance, although actual ancestry was retrieved.",
-      "hold_reason": "Availability start/offset inputs are disabled during creation so accepted newer edits cannot be discarded by completion. Committed pending-request regression. No associated repair PR was found for the claimed main commit; PEER_REVIEW §4 requires the normal linked-PR review process. Placeholder main hashes in several replies further weaken claim provenance, although actual ancestry was retrieved.",
-      "fix_pr_or_commit_url": null,
+      "eligibility_release_time_beijing": "2026-12-05T17:29:58+08:00",
+      "evidence_summary": "Availability start/offset inputs are disabled during creation so accepted newer edits cannot be discarded by completion. Committed pending-request regression. Dec 5 staff review accepted the verified main commit and committed regression evidence supplied by the team.",
+      "hold_reason": null,
+      "fix_pr_or_commit_url": "https://github.com/WilliamJokuS/CSC4801_Team_I_Died_of_a_HeartAttack/commit/063bb7fb2b857b2b98f6a3a0e65c4f3c4130551c",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
       "ta_reply_url": null,
-      "already_credited": false
+      "already_credited": false,
+      "prior_cutoff_decision": "Hold",
+      "prior_cutoff_hold_reason": "Availability start/offset inputs are disabled during creation so accepted newer edits cannot be discarded by completion. Committed pending-request regression. No associated repair PR was found for the claimed main commit; PEER_REVIEW §4 requires the normal linked-PR review process. Placeholder main hashes in several replies further weaken claim provenance, although actual ancestry was retrieved.",
+      "regression_evidence": [
+        "https://github.com/WilliamJokuS/CSC4801_Team_I_Died_of_a_HeartAttack/blob/063bb7fb2b857b2b98f6a3a0e65c4f3c4130551c/testing/src/regression/issue-29-availability-overwrite-input.test.tsx"
+      ],
+      "supporting_fix_commits": [],
+      "same_root_follow_up_issues": []
     },
     {
       "request_id": 7402947723,
@@ -7719,19 +7756,31 @@
       "request_type": "Repair",
       "beneficiary": "I Died of a Heart Attack",
       "classification": "Functional",
-      "decision": "Hold",
-      "incremental_points": 0,
+      "decision": "Confirmed",
+      "incremental_points": 2,
       "first_request_url": "https://github.com/WilliamJokuS/CSC4801_Team_I_Died_of_a_HeartAttack/issues/28#issuecomment-7402947723",
       "first_request_time_beijing": "2026-12-04 13:59:08",
       "first_request_created_utc": "2026-12-04T05:59:08Z",
-      "eligibility_release_time_beijing": null,
-      "evidence_summary": "Fresh applicant status/booking data now replace cached values except local status overrides; subsequent booking fix keeps fresh interview fields even on previously updated rows. #39 is the remaining branch of this same stale-row merge defect. No associated repair PR was found for the claimed main commit; PEER_REVIEW §4 requires the normal linked-PR review process. Placeholder main hashes in several replies further weaken claim provenance, although actual ancestry was retrieved.",
-      "hold_reason": "Fresh applicant status/booking data now replace cached values except local status overrides; subsequent booking fix keeps fresh interview fields even on previously updated rows. #39 is the remaining branch of this same stale-row merge defect. No associated repair PR was found for the claimed main commit; PEER_REVIEW §4 requires the normal linked-PR review process. Placeholder main hashes in several replies further weaken claim provenance, although actual ancestry was retrieved.",
-      "fix_pr_or_commit_url": null,
+      "eligibility_release_time_beijing": "2026-12-05T17:29:58+08:00",
+      "evidence_summary": "Fresh applicant status/booking data now replace cached values except local status overrides; subsequent booking fix keeps fresh interview fields even on previously updated rows. #39 is the remaining branch of this same stale-row merge defect. Dec 5 staff review accepted the verified main commit and committed regression evidence supplied by the team.",
+      "hold_reason": null,
+      "fix_pr_or_commit_url": "https://github.com/WilliamJokuS/CSC4801_Team_I_Died_of_a_HeartAttack/commit/063bb7fb2b857b2b98f6a3a0e65c4f3c4130551c",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
       "ta_reply_url": null,
-      "already_credited": false
+      "already_credited": false,
+      "prior_cutoff_decision": "Hold",
+      "prior_cutoff_hold_reason": "Fresh applicant status/booking data now replace cached values except local status overrides; subsequent booking fix keeps fresh interview fields even on previously updated rows. #39 is the remaining branch of this same stale-row merge defect. No associated repair PR was found for the claimed main commit; PEER_REVIEW §4 requires the normal linked-PR review process. Placeholder main hashes in several replies further weaken claim provenance, although actual ancestry was retrieved.",
+      "regression_evidence": [
+        "https://github.com/WilliamJokuS/CSC4801_Team_I_Died_of_a_HeartAttack/blob/063bb7fb2b857b2b98f6a3a0e65c4f3c4130551c/testing/src/regression/issue-28-applicants-refresh-stale-rows.test.tsx",
+        "https://github.com/WilliamJokuS/CSC4801_Team_I_Died_of_a_HeartAttack/blob/9dad70ea5dd3df0bde2d482d14b0ca83c7d35de3/testing/src/regression/issue-39-confirmed-set-hides-booking.test.tsx"
+      ],
+      "supporting_fix_commits": [
+        "https://github.com/WilliamJokuS/CSC4801_Team_I_Died_of_a_HeartAttack/commit/9dad70ea5dd3df0bde2d482d14b0ca83c7d35de3"
+      ],
+      "same_root_follow_up_issues": [
+        "https://github.com/WilliamJokuS/CSC4801_Team_I_Died_of_a_HeartAttack/issues/39"
+      ]
     },
     {
       "request_id": 7402988572,
@@ -10055,19 +10104,31 @@
       "request_type": "Repair",
       "beneficiary": "I Died of a Heart Attack",
       "classification": "Functional",
-      "decision": "Hold",
-      "incremental_points": 0,
+      "decision": "Confirmed",
+      "incremental_points": 2,
       "first_request_url": "https://github.com/WilliamJokuS/CSC4801_Team_I_Died_of_a_HeartAttack/issues/40#issuecomment-7405187427",
       "first_request_time_beijing": "2026-12-04 15:51:45",
       "first_request_created_utc": "2026-12-04T07:51:45Z",
-      "eligibility_release_time_beijing": null,
-      "evidence_summary": "FP-TEST-1: fakePrisma SQL adapter ignored owner predicate, so the advertised non-owner test took the wrong branch. Shared adapter corrected and focused regression committed; #43 is the same incomplete adapter-filter repair. No associated repair PR was found for the claimed main commit; PEER_REVIEW §4 requires the normal linked-PR review process. Placeholder main hashes in several replies further weaken claim provenance, although actual ancestry was retrieved.",
-      "hold_reason": "FP-TEST-1: fakePrisma SQL adapter ignored owner predicate, so the advertised non-owner test took the wrong branch. Shared adapter corrected and focused regression committed; #43 is the same incomplete adapter-filter repair. No associated repair PR was found for the claimed main commit; PEER_REVIEW §4 requires the normal linked-PR review process. Placeholder main hashes in several replies further weaken claim provenance, although actual ancestry was retrieved.",
+      "eligibility_release_time_beijing": "2026-12-05T17:29:58+08:00",
+      "evidence_summary": "FP-TEST-1: fakePrisma SQL adapter ignored owner predicate, so the advertised non-owner test took the wrong branch. Shared adapter corrected and focused regression committed; #43 is the same incomplete adapter-filter repair. Dec 5 staff review accepted the verified main commit and committed regression evidence supplied by the team.",
+      "hold_reason": null,
       "fix_pr_or_commit_url": "https://github.com/WilliamJokuS/CSC4801_Team_I_Died_of_a_HeartAttack/commit/189911d13f2680134c69f0fae7cb0b35472e5485",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
       "ta_reply_url": null,
-      "already_credited": false
+      "already_credited": false,
+      "prior_cutoff_decision": "Hold",
+      "prior_cutoff_hold_reason": "FP-TEST-1: fakePrisma SQL adapter ignored owner predicate, so the advertised non-owner test took the wrong branch. Shared adapter corrected and focused regression committed; #43 is the same incomplete adapter-filter repair. No associated repair PR was found for the claimed main commit; PEER_REVIEW §4 requires the normal linked-PR review process. Placeholder main hashes in several replies further weaken claim provenance, although actual ancestry was retrieved.",
+      "regression_evidence": [
+        "https://github.com/WilliamJokuS/CSC4801_Team_I_Died_of_a_HeartAttack/blob/189911d13f2680134c69f0fae7cb0b35472e5485/testing/src/regression/issue-40-fakeprisma-slot-employer-filter.test.ts",
+        "https://github.com/WilliamJokuS/CSC4801_Team_I_Died_of_a_HeartAttack/blob/82c5a045e58bed132ba45ce22b62f177d3b1954e/testing/src/regression/issue-43-fakeprisma-bookslot-filter.test.ts"
+      ],
+      "supporting_fix_commits": [
+        "https://github.com/WilliamJokuS/CSC4801_Team_I_Died_of_a_HeartAttack/commit/82c5a045e58bed132ba45ce22b62f177d3b1954e"
+      ],
+      "same_root_follow_up_issues": [
+        "https://github.com/WilliamJokuS/CSC4801_Team_I_Died_of_a_HeartAttack/issues/43"
+      ]
     },
     {
       "request_id": 7405444316,
@@ -13383,19 +13444,28 @@
       "request_type": "Repair",
       "beneficiary": "I Died of a Heart Attack",
       "classification": "Functional",
-      "decision": "Hold",
-      "incremental_points": 0,
+      "decision": "Confirmed",
+      "incremental_points": 2,
       "first_request_url": "https://github.com/WilliamJokuS/CSC4801_Team_I_Died_of_a_HeartAttack/issues/38#issuecomment-7409462352",
       "first_request_time_beijing": "2026-12-04 18:59:11",
       "first_request_created_utc": "2026-12-04T10:59:11Z",
-      "eligibility_release_time_beijing": null,
-      "evidence_summary": "New refresh merge resurrected externally deleted slots. Authoritative replacement removes locallyCreatedIds reinsertion; committed deleted-slot regression. New regression introduced by #33 repair, not a second payload for the original missing refresh. No associated repair PR was found for the claimed main commit; PEER_REVIEW §4 requires the normal linked-PR review process. Placeholder main hashes in several replies further weaken claim provenance, although actual ancestry was retrieved.",
-      "hold_reason": "New refresh merge resurrected externally deleted slots. Authoritative replacement removes locallyCreatedIds reinsertion; committed deleted-slot regression. New regression introduced by #33 repair, not a second payload for the original missing refresh. No associated repair PR was found for the claimed main commit; PEER_REVIEW §4 requires the normal linked-PR review process. Placeholder main hashes in several replies further weaken claim provenance, although actual ancestry was retrieved.",
+      "eligibility_release_time_beijing": "2026-12-05T17:29:58+08:00",
+      "evidence_summary": "New refresh merge resurrected externally deleted slots. Authoritative replacement removes locallyCreatedIds reinsertion; committed deleted-slot regression. New regression introduced by #33 repair, not a second payload for the original missing refresh. Dec 5 staff review accepted the verified main commit and committed regression evidence supplied by the team.",
+      "hold_reason": null,
       "fix_pr_or_commit_url": "https://github.com/WilliamJokuS/CSC4801_Team_I_Died_of_a_HeartAttack/commit/e7f02502d6b36c0a853fb57e7841871d85be3c4a",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
       "ta_reply_url": null,
-      "already_credited": false
+      "already_credited": false,
+      "prior_cutoff_decision": "Hold",
+      "prior_cutoff_hold_reason": "New refresh merge resurrected externally deleted slots. Authoritative replacement removes locallyCreatedIds reinsertion; committed deleted-slot regression. New regression introduced by #33 repair, not a second payload for the original missing refresh. No associated repair PR was found for the claimed main commit; PEER_REVIEW §4 requires the normal linked-PR review process. Placeholder main hashes in several replies further weaken claim provenance, although actual ancestry was retrieved.",
+      "regression_evidence": [
+        "https://github.com/WilliamJokuS/CSC4801_Team_I_Died_of_a_HeartAttack/blob/e7f02502d6b36c0a853fb57e7841871d85be3c4a/testing/src/regression/issue-38-overlap-resurrects-deleted-slot.test.tsx"
+      ],
+      "supporting_fix_commits": [
+        "https://github.com/WilliamJokuS/CSC4801_Team_I_Died_of_a_HeartAttack/commit/9dad70ea5dd3df0bde2d482d14b0ca83c7d35de3"
+      ],
+      "same_root_follow_up_issues": []
     },
     {
       "request_id": 7409469672,
@@ -13415,19 +13485,28 @@
       "request_type": "Repair",
       "beneficiary": "I Died of a Heart Attack",
       "classification": "Functional",
-      "decision": "Hold",
-      "incremental_points": 0,
+      "decision": "Confirmed",
+      "incremental_points": 2,
       "first_request_url": "https://github.com/WilliamJokuS/CSC4801_Team_I_Died_of_a_HeartAttack/issues/37#issuecomment-7409469672",
       "first_request_time_beijing": "2026-12-04 18:59:28",
       "first_request_created_utc": "2026-12-04T10:59:28Z",
-      "eligibility_release_time_beijing": null,
-      "evidence_summary": "Applicant cards expose stable candidate ID fragment plus full-ID title to distinguish same display names; dedicated component regression. No associated repair PR was found for the claimed main commit; PEER_REVIEW §4 requires the normal linked-PR review process. Placeholder main hashes in several replies further weaken claim provenance, although actual ancestry was retrieved.",
-      "hold_reason": "Applicant cards expose stable candidate ID fragment plus full-ID title to distinguish same display names; dedicated component regression. No associated repair PR was found for the claimed main commit; PEER_REVIEW §4 requires the normal linked-PR review process. Placeholder main hashes in several replies further weaken claim provenance, although actual ancestry was retrieved.",
+      "eligibility_release_time_beijing": "2026-12-05T17:29:58+08:00",
+      "evidence_summary": "Applicant cards expose stable candidate ID fragment plus full-ID title to distinguish same display names; dedicated component regression. Dec 5 staff review accepted the verified main commit and committed regression evidence supplied by the team.",
+      "hold_reason": null,
       "fix_pr_or_commit_url": "https://github.com/WilliamJokuS/CSC4801_Team_I_Died_of_a_HeartAttack/commit/e7f02502d6b36c0a853fb57e7841871d85be3c4a",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
       "ta_reply_url": null,
-      "already_credited": false
+      "already_credited": false,
+      "prior_cutoff_decision": "Hold",
+      "prior_cutoff_hold_reason": "Applicant cards expose stable candidate ID fragment plus full-ID title to distinguish same display names; dedicated component regression. No associated repair PR was found for the claimed main commit; PEER_REVIEW §4 requires the normal linked-PR review process. Placeholder main hashes in several replies further weaken claim provenance, although actual ancestry was retrieved.",
+      "regression_evidence": [
+        "https://github.com/WilliamJokuS/CSC4801_Team_I_Died_of_a_HeartAttack/blob/e7f02502d6b36c0a853fb57e7841871d85be3c4a/testing/src/regression/issue-37-same-name-applicants.test.tsx"
+      ],
+      "supporting_fix_commits": [
+        "https://github.com/WilliamJokuS/CSC4801_Team_I_Died_of_a_HeartAttack/commit/9dad70ea5dd3df0bde2d482d14b0ca83c7d35de3"
+      ],
+      "same_root_follow_up_issues": []
     },
     {
       "request_id": 7409621181,
@@ -13708,19 +13787,28 @@
       "request_type": "Repair",
       "beneficiary": "I Died of a Heart Attack",
       "classification": "Functional",
-      "decision": "Hold",
-      "incremental_points": 0,
+      "decision": "Confirmed",
+      "incremental_points": 2,
       "first_request_url": "https://github.com/WilliamJokuS/CSC4801_Team_I_Died_of_a_HeartAttack/issues/42#issuecomment-7409769507",
       "first_request_time_beijing": "2026-12-04 19:11:57",
       "first_request_created_utc": "2026-12-04T11:11:57Z",
-      "eligibility_release_time_beijing": null,
-      "evidence_summary": "Shared registration/login schema IDNA-normalizes domain before length/email validation. Dedicated Unicode/Punycode alias regression and independent reported browser retest cover original failure; same-account/duplicate controls included. No associated repair PR was found for the claimed main commit; PEER_REVIEW §4 requires the normal linked-PR review process. Placeholder main hashes in several replies further weaken claim provenance, although actual ancestry was retrieved.",
-      "hold_reason": "Shared registration/login schema IDNA-normalizes domain before length/email validation. Dedicated Unicode/Punycode alias regression and independent reported browser retest cover original failure; same-account/duplicate controls included. No associated repair PR was found for the claimed main commit; PEER_REVIEW §4 requires the normal linked-PR review process. Placeholder main hashes in several replies further weaken claim provenance, although actual ancestry was retrieved.",
+      "eligibility_release_time_beijing": "2026-12-05T17:29:58+08:00",
+      "evidence_summary": "Shared registration/login schema IDNA-normalizes domain before length/email validation. Dedicated Unicode/Punycode alias regression and independent reported browser retest cover original failure; same-account/duplicate controls included. Dec 5 staff review accepted the verified main commit and committed regression evidence supplied by the team.",
+      "hold_reason": null,
       "fix_pr_or_commit_url": "https://github.com/WilliamJokuS/CSC4801_Team_I_Died_of_a_HeartAttack/commit/a3b57ea1912ab658c0eb737b008c61c1e279040a",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
       "ta_reply_url": null,
-      "already_credited": false
+      "already_credited": false,
+      "prior_cutoff_decision": "Hold",
+      "prior_cutoff_hold_reason": "Shared registration/login schema IDNA-normalizes domain before length/email validation. Dedicated Unicode/Punycode alias regression and independent reported browser retest cover original failure; same-account/duplicate controls included. No associated repair PR was found for the claimed main commit; PEER_REVIEW §4 requires the normal linked-PR review process. Placeholder main hashes in several replies further weaken claim provenance, although actual ancestry was retrieved.",
+      "regression_evidence": [
+        "https://github.com/WilliamJokuS/CSC4801_Team_I_Died_of_a_HeartAttack/blob/a3b57ea1912ab658c0eb737b008c61c1e279040a/testing/src/regression/issue-42-idn-email-login.test.ts"
+      ],
+      "supporting_fix_commits": [
+        "https://github.com/WilliamJokuS/CSC4801_Team_I_Died_of_a_HeartAttack/commit/c82843a2fa1431245d938d9247306c7a84c21ee3"
+      ],
+      "same_root_follow_up_issues": []
     },
     {
       "request_id": 7409816918,
@@ -14925,19 +15013,26 @@
       "request_type": "Repair",
       "beneficiary": "I Died of a Heart Attack",
       "classification": "Functional",
-      "decision": "Hold",
-      "incremental_points": 0,
+      "decision": "Confirmed",
+      "incremental_points": 2,
       "first_request_url": "https://github.com/WilliamJokuS/CSC4801_Team_I_Died_of_a_HeartAttack/issues/44#issuecomment-7410215073",
       "first_request_time_beijing": "2026-12-04 19:31:38",
       "first_request_created_utc": "2026-12-04T11:31:38Z",
-      "eligibility_release_time_beijing": null,
-      "evidence_summary": "Employer job editor disables all editable fields while saving so successful navigation cannot discard input accepted in flight. Dedicated pending-save regression; separate editor from availability #29. No associated repair PR was found for the claimed main commit; PEER_REVIEW §4 requires the normal linked-PR review process. Placeholder main hashes in several replies further weaken claim provenance, although actual ancestry was retrieved.",
-      "hold_reason": "Employer job editor disables all editable fields while saving so successful navigation cannot discard input accepted in flight. Dedicated pending-save regression; separate editor from availability #29. No associated repair PR was found for the claimed main commit; PEER_REVIEW §4 requires the normal linked-PR review process. Placeholder main hashes in several replies further weaken claim provenance, although actual ancestry was retrieved.",
+      "eligibility_release_time_beijing": "2026-12-05T17:29:58+08:00",
+      "evidence_summary": "Employer job editor disables all editable fields while saving so successful navigation cannot discard input accepted in flight. Dedicated pending-save regression; separate editor from availability #29. Dec 5 staff review accepted the verified main commit and committed regression evidence supplied by the team.",
+      "hold_reason": null,
       "fix_pr_or_commit_url": "https://github.com/WilliamJokuS/CSC4801_Team_I_Died_of_a_HeartAttack/commit/5463faa19c50ba686f3ba2ff8b088d0a99b6c8c0",
       "duplicate_of": null,
       "review_method": "Static filing-spec, report, patch and committed-regression review; student runtime tests not independently executed.",
       "ta_reply_url": null,
-      "already_credited": false
+      "already_credited": false,
+      "prior_cutoff_decision": "Hold",
+      "prior_cutoff_hold_reason": "Employer job editor disables all editable fields while saving so successful navigation cannot discard input accepted in flight. Dedicated pending-save regression; separate editor from availability #29. No associated repair PR was found for the claimed main commit; PEER_REVIEW §4 requires the normal linked-PR review process. Placeholder main hashes in several replies further weaken claim provenance, although actual ancestry was retrieved.",
+      "regression_evidence": [
+        "https://github.com/WilliamJokuS/CSC4801_Team_I_Died_of_a_HeartAttack/blob/5463faa19c50ba686f3ba2ff8b088d0a99b6c8c0/testing/src/regression/issue-44-job-save-discards-pending-edit.test.tsx"
+      ],
+      "supporting_fix_commits": [],
+      "same_root_follow_up_issues": []
     },
     {
       "request_id": 7410282996,
@@ -17590,5 +17685,137 @@
       "reason": "After Dec 4 20:00 cutoff; carry to Dec 5."
     }
   ],
-  "prior_holds_resolved_as_duplicates": []
+  "prior_holds_resolved_as_duplicates": [],
+  "post_cutoff_review": {
+    "decided_at_beijing": "2026-12-05T17:29:58+08:00",
+    "evidence_source": "Duston’s email to the teaching team supplying exact main commits for the existing TA-tagged repair claims.",
+    "email_sent_at": null,
+    "decision": "For the eleven listed legacy claims, accept the verified main commits and committed regressions as repair evidence.",
+    "points": 22,
+    "issue_numbers": [
+      19,
+      28,
+      29,
+      30,
+      33,
+      34,
+      37,
+      38,
+      40,
+      42,
+      44
+    ],
+    "standings_at_cutoff": [
+      {
+        "team": "Pivot",
+        "rank": 1,
+        "baseline_points": 66.0,
+        "added_points": 188.0,
+        "total_points": 254,
+        "attacks": 104,
+        "defenses": 23,
+        "new_attacks": 74,
+        "new_defenses": 20
+      },
+      {
+        "team": "Zzz",
+        "rank": 2,
+        "baseline_points": 131.0,
+        "added_points": 58.0,
+        "total_points": 189.0,
+        "attacks": 67,
+        "defenses": 29,
+        "new_attacks": 7,
+        "new_defenses": 22
+      },
+      {
+        "team": "Pairwise",
+        "rank": 3,
+        "baseline_points": 36.0,
+        "added_points": 126.0,
+        "total_points": 162,
+        "attacks": 62,
+        "defenses": 19,
+        "new_attacks": 58,
+        "new_defenses": 5
+      },
+      {
+        "team": "Accept All",
+        "rank": 4,
+        "baseline_points": 55.5,
+        "added_points": 96.0,
+        "total_points": 151.5,
+        "attacks": 19,
+        "defenses": 57,
+        "new_attacks": 5,
+        "new_defenses": 43
+      },
+      {
+        "team": "SuperBall",
+        "rank": 5,
+        "baseline_points": 44.0,
+        "added_points": 44.0,
+        "total_points": 88,
+        "attacks": 7,
+        "defenses": 37,
+        "new_attacks": 2,
+        "new_defenses": 20
+      },
+      {
+        "team": "I Died of a Heart Attack",
+        "rank": 6,
+        "baseline_points": 36.0,
+        "added_points": 24.0,
+        "total_points": 60,
+        "attacks": 19,
+        "defenses": 11,
+        "new_attacks": 9,
+        "new_defenses": 3
+      },
+      {
+        "team": "Recruiter Finder",
+        "rank": 7,
+        "baseline_points": 56.0,
+        "added_points": 0.0,
+        "total_points": 56,
+        "attacks": 0,
+        "defenses": 28,
+        "new_attacks": 0,
+        "new_defenses": 0
+      },
+      {
+        "team": "Honk Honk",
+        "rank": 8,
+        "baseline_points": 19.5,
+        "added_points": 30.0,
+        "total_points": 49.5,
+        "attacks": 0,
+        "defenses": 25,
+        "new_attacks": 0,
+        "new_defenses": 15
+      },
+      {
+        "team": "XYZ",
+        "rank": 9,
+        "baseline_points": 15.5,
+        "added_points": 2.0,
+        "total_points": 17.5,
+        "attacks": 1,
+        "defenses": 8,
+        "new_attacks": 0,
+        "new_defenses": 1
+      },
+      {
+        "team": "Big Fat Fish",
+        "rank": 10,
+        "baseline_points": 4.0,
+        "added_points": 0.0,
+        "total_points": 4,
+        "attacks": 0,
+        "defenses": 2,
+        "new_attacks": 0,
+        "new_defenses": 0
+      }
+    ]
+  }
 }

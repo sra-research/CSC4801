@@ -88,7 +88,7 @@ For a disputed report, record the course requirement or the filing-commit team s
 
 ### Recorded snapshots
 
-- [Dec 4, 2026 audit ledger](audits/2026-12-04.md) — PR #8 baseline, reviewed Dec 3 20:00–Dec 4 20:00 Beijing requests, and newly eligible prior holds. Includes separate attack/repair decisions, fix-evidence review, and duplicate-root reconciliation. [Machine-readable data](audits/2026-12-04.json).
+- [Dec 4, 2026 audit ledger](audits/2026-12-04.md) — PR #8 baseline, reviewed Dec 3 20:00–Dec 4 20:00 Beijing requests, and newly eligible prior holds. Includes the Dec 5 review awarding 22 points for eleven earlier repair claims, with the original cutoff standings preserved in the ledger. [Machine-readable data](audits/2026-12-04.json).
 
 - [Dec 3, 2026 audit ledger](audits/2026-12-03.md) — PR #7 baseline and reviewed Dec 2 20:00–Dec 3 20:00 Beijing requests tagging either TA. [Machine-readable data](audits/2026-12-03.json).
 - [Dec 2, 2026 audit ledger](audits/2026-12-02.md) — PR #5 baseline plus all reviewed Dec 1 20:00–Dec 2 20:00 Beijing requests tagging `@Weaverzhu` or `@xyliu-cs` (including the 11 Dec 1 post-20:00 rollovers, 3 Dec 1 edited repair tags, and 4 reconciled Nov 30–Dec 1 overnight repair requests), with filing-time specification review, itemized historical corrections and separate post-cutoff adjudications. [Machine-readable data](audits/2026-12-02.json).
