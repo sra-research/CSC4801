@@ -89,10 +89,12 @@ For a disputed report, record the course requirement or the filing-commit team s
 For the December 2026 closeout, original audit reports and linked repair PRs
 with regression evidence merged to main were due Dec 4 at 20:00 Beijing time.
 The instructor ruled that repairs submitted as direct commits earn zero.
-Eligible confirmations and TA-tagged score requests were collected through
-Dec 5 at 20:00 Beijing time.
+Eligible score requests tagging either TA were collected through Dec 6 at
+20:00 Beijing time. Findings use defender confirmation or the valid 25-hour rule.
 
 ### Recorded snapshots
+
+- [Dec 6, 2026 final audit ledger](audits/2026-12-06.md) — closeout score requests supplementing PR #12. [Machine-readable data](audits/2026-12-06.json).
 
 - [Dec 5, 2026 final audit ledger](audits/2026-12-05.md) — PR #11 baseline and final confirmations and score requests through Dec 5 at 20:00 Beijing time. Finding filings and complete repairs closed Dec 4 at 20:00. [Machine-readable data](audits/2026-12-05.json).
 
